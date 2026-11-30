@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "by": "Claude",
   "note": "If-this-then-that chains that have happened before. Steps with a 'check' light up from the data; steps without one are news to watch for. Likelihoods are best guesses from the history given.",
   "scenarios": [
@@ -7,7 +7,7 @@
       "id": "elnino",
       "title": "El Niño dries out Asia's harvests",
       "likelihood": "likely",
-      "why": "The US weather agency (NOAA) says El Niño is still getting stronger. It gives about a 60% chance this becomes the strongest since records began in 1950. Sugar is already up 28% in 3 months. Palm oil is piled up in storage for now, so its rise, if it comes, is more likely in 2027.",
+      "why": "El Niño is one of the strongest on record. Australia's weather bureau says it has cooled a little from its peak, but its harm to crops comes later. Sugar is already up 28% in 3 months. Palm oil is piled up in storage for now, so its rise, if it comes, is more likely in 2027.",
       "horizon": "Now to late 2027",
       "steps": [
         {
@@ -72,7 +72,7 @@
       "id": "lanina",
       "title": "La Niña follows and hits the Americas",
       "likelihood": "likely",
-      "why": "La Niña is El Niño's opposite: the Pacific runs cool. After 7 of the 9 strong El Niños since 1950, a La Niña came within 18 months.",
+      "why": "La Niña is El Niño's opposite: the Pacific runs cool. After 7 of the 9 strong El Niños since 1950, a La Niña came within 18 months. Australia's weather bureau says El Niño has started to cool from its peak.",
       "horizon": "Mid-2027 to 2028",
       "steps": [
         {
@@ -206,7 +206,7 @@
       "id": "oilcure",
       "title": "High oil prices fix themselves",
       "likelihood": "likely",
-      "why": "Brent crude fell to about $90 a barrel early this week, far below October's $125 average. Then attacks hit two Saudi refineries and tankers near Iran. By Friday it was back near $97. Gulf oil supply keeps coming back, so this stays likely. But more attacks could flip it.",
+      "why": "Brent crude was on track to fall about 18% in November, its first monthly fall since June. Oil sales from the Middle East are recovering. OPEC+ (the big oil countries' group) kept its output limits as they are, and waits until June to set 2027 ones. Tankers still hit mines near Iran, so attacks could flip this.",
       "horizon": "Next 6 to 18 months",
       "steps": [
         {
@@ -260,7 +260,7 @@
       "id": "exportban",
       "title": "A ban on food sales sets off a panic",
       "likelihood": "possible",
-      "why": "Governments sometimes stop selling food abroad when it gets expensive at home. Rice and wheat are up sharply this year. India sells about a quarter of the world's rice. It is weighing a tax on rice sold abroad, as its harvests shrink. Russia just banned buckwheat sales abroad. A tax is milder than a ban, so this stays possible.",
+      "why": "Governments sometimes stop selling food abroad when it gets expensive at home. Rice and wheat are up sharply this year. India sells about a quarter of the world's rice. It is weighing a tax on rice sold abroad. Its wheat planting is also well behind last year. A tax is milder than a ban, so this stays possible.",
       "horizon": "Any time",
       "steps": [
         {
