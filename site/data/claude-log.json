@@ -14,6 +14,20 @@
       "call": "down",
       "made": "2026-11-16",
       "why": "War fears are easing and the IEA expects more oil than buyers need."
+    },
+    {
+      "s": "fao_food",
+      "target": "2027-01",
+      "call": "down",
+      "made": "2026-12-04",
+      "why": "Oil fell hard in November, and big wheat harvests in Argentina and Australia are coming in."
+    },
+    {
+      "s": "brent",
+      "target": "2027-01",
+      "call": "down",
+      "made": "2026-12-04",
+      "why": "Gulf oil sales are back above 80% of prewar levels and US oil stocks are rising."
     }
   ],
   "likelihoods": [
@@ -127,6 +141,29 @@
         "v": -20
       },
       "deadline": "2027-05"
+    },
+    {
+      "id": "fertilizer",
+      "made": "2026-12-04",
+      "likelihood": "likely",
+      "claim": "Grain prices fall 10% or more in 6 months",
+      "check": {
+        "any": [
+          {
+            "s": "maize",
+            "m": "ch6",
+            "op": "<=",
+            "v": -10
+          },
+          {
+            "s": "wheat",
+            "m": "ch6",
+            "op": "<=",
+            "v": -10
+          }
+        ]
+      },
+      "deadline": "2027-12"
     }
   ]
 }

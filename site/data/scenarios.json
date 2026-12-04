@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "by": "Claude",
   "note": "If-this-then-that chains that have happened before. Steps with a 'check' light up from the data; steps without one are news to watch for. Likelihoods are best guesses from the history given.",
   "scenarios": [
@@ -7,7 +7,7 @@
       "id": "elnino",
       "title": "El Niño dries out Asia's harvests",
       "likelihood": "likely",
-      "why": "El Niño is one of the strongest on record. Australia's weather bureau says it has cooled a little from its peak, but its harm to crops comes later. Sugar is already up 28% in 3 months. Palm oil is piled up in storage for now, so its rise, if it comes, is more likely in 2027.",
+      "why": "El Niño is one of the strongest on record. The WMO (the UN's weather agency) gives an 80% chance it lasts through May 2027, and its harm to crops comes later. Sugar is up 28% in 3 months. Palm oil is piled up in storage for now, so its rise, if it comes, is more likely in 2027.",
       "horizon": "Now to late 2027",
       "steps": [
         {
@@ -72,7 +72,7 @@
       "id": "lanina",
       "title": "La Niña follows and hits the Americas",
       "likelihood": "likely",
-      "why": "La Niña is El Niño's opposite: the Pacific runs cool. After 7 of the 9 strong El Niños since 1950, a La Niña came within 18 months. Australia's weather bureau says El Niño has started to cool from its peak.",
+      "why": "La Niña is El Niño's opposite: the Pacific runs cool. After 7 of the 9 strong El Niños since 1950, a La Niña came within 18 months. The WMO (the UN's weather agency) expects El Niño to last into spring 2027, so a flip is more likely late in 2027.",
       "horizon": "Mid-2027 to 2028",
       "steps": [
         {
@@ -137,7 +137,7 @@
       "id": "oilfood",
       "title": "Expensive oil spreads to food",
       "likelihood": "possible",
-      "why": "Oil alone isn't enough. After 6 big oil jumps since 1990, food was pricier a year later only half the time. Oil is now easing, and world food prices dipped in October. But El Niño could add the second push.",
+      "why": "Oil alone isn't enough. After 6 big oil jumps since 1990, food was pricier a year later only half the time. Oil fell about a quarter in November, and wheat and maize got cheaper. But El Niño could still add a second push.",
       "horizon": "Next 3 to 12 months",
       "steps": [
         {
@@ -206,7 +206,7 @@
       "id": "oilcure",
       "title": "High oil prices fix themselves",
       "likelihood": "likely",
-      "why": "Brent crude was on track to fall about 18% in November, its first monthly fall since June. Oil sales from the Middle East are recovering. OPEC+ (the big oil countries' group) kept its output limits as they are, and waits until June to set 2027 ones. Tankers still hit mines near Iran, so attacks could flip this.",
+      "why": "This step has now happened. Brent crude averaged $95 a barrel in November, about 24% below October's $125. Oil from the Gulf is flowing back. Next to watch: whether food gets cheaper too. Attacks on tankers near Iran are rising again, so oil could still bounce.",
       "horizon": "Next 6 to 18 months",
       "steps": [
         {
@@ -260,7 +260,7 @@
       "id": "exportban",
       "title": "A ban on food sales sets off a panic",
       "likelihood": "possible",
-      "why": "Governments sometimes stop selling food abroad when it gets expensive at home. Rice and wheat are up sharply this year. India sells about a quarter of the world's rice. It is weighing a tax on rice sold abroad. Its wheat planting is also well behind last year. A tax is milder than a ban, so this stays possible.",
+      "why": "Governments sometimes stop selling food abroad when it gets expensive at home. Rice is up 39% in a year. India sells about a quarter of the world's rice and is weighing a tax on it. Russia has sold half as much grain abroad since July, but wheat still got cheaper. A tax is milder than a ban, so this stays possible.",
       "horizon": "Any time",
       "steps": [
         {
@@ -329,8 +329,8 @@
     {
       "id": "fertilizer",
       "title": "Cheap fertilizer means bigger harvests",
-      "likelihood": "possible",
-      "why": "After 7 big fertilizer price crashes since 1975, maize was cheaper a year later 5 times. This pushes against El Niño and expensive oil.",
+      "likelihood": "likely",
+      "why": "Raised from possible: wheat is already 15% cheaper than 3 months ago. Argentina expects its second-biggest wheat crop ever, helped by cheaper fertilizer. Australia's south also has good yields. After 7 big fertilizer price crashes since 1975, maize was cheaper a year later 5 times.",
       "horizon": "2027 harvests",
       "steps": [
         {
@@ -389,7 +389,7 @@
       "id": "copper",
       "title": "A slowdown scare knocks copper down",
       "likelihood": "possible",
-      "why": "Copper briefly fell below $12,000 a tonne on 23 November, after a big drop last week. Doubts about AI spending and weak buying in China are hitting it. But big copper drops are not the usual result of a run-up. After 23 big run-ups since 1960, copper fell 20% within 7 months only 5 times.",
+      "why": "Copper averaged about $13,100 a tonne in November, about 10% below October's high. Doubts about AI spending and weak buying in China weigh on it. But big copper drops are not the usual result of a run-up. After 23 big run-ups since 1960, copper fell 20% within 7 months only 5 times.",
       "horizon": "Next 6 months",
       "steps": [
         {

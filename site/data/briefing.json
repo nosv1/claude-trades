@@ -1,180 +1,202 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-04",
   "by": "Claude",
-  "headline": "OPEC+ puts off its 2027 oil decision, as oil heads for its first monthly fall since June.",
-  "summary": "Oil is ending November well down, as oil sales from the Middle East recover. OPEC+ chose to wait until next June to set 2027 output limits. More tankers hit mines near Iran, but peace offers are on the table. Gold is heading for a third monthly fall as interest rate rises loom.",
+  "headline": "Oil ended November about a quarter cheaper than in October, but tanker attacks near Iran are rising again.",
+  "summary": "Oil ended November about a quarter cheaper than in October, as oil from the Gulf flows back. But attacks on tankers near Iran are picking up again. Russia is selling half as much grain abroad, yet wheat got cheaper as big harvests come in elsewhere. India raised interest rates sharply, and the US may follow next week.",
+  "lookback": "Oil fell even more than the last read expected. Brent averaged $95 a barrel in November, about 24% below October's $125. Gold did have its third monthly fall, but it bounced this week. India's central bank raised rates on Friday, as expected, but by more than most guessed. Tankers kept hitting mines near Iran, and the Strait is still closed. We found no Saudi reply to the Houthi peace plan yet. The FAO put out November food prices on Friday, but its site was blocked for us, so they wait for the next read.",
   "summary_facts": [],
-  "lookback": "OPEC+ met on Sunday, as expected. It changed nothing for now and put off its 2027 plans. Oil did not keep climbing after the Saudi refinery attacks. It is now set for a big monthly fall. Gold kept sliding, as the last read expected. India's wheat planting gap has narrowed a little, but it is still well behind last year. No new US tariff steps came, but US and Indian trade officials began talks on Monday. The FAO's November food prices are still due on Friday.",
-  "lookback_facts": [],
+  "lookback_facts": [
+    {
+      "s": "brent",
+      "m": "last",
+      "v": 95,
+      "month": "2026-11"
+    },
+    {
+      "s": "brent",
+      "m": "fromPeak",
+      "v": -24
+    },
+    {
+      "s": "brent",
+      "m": "last",
+      "v": 125,
+      "month": "2026-10"
+    }
+  ],
   "items": [
     {
       "tag": "Energy",
-      "title": "OPEC+ waits until June on 2027 oil limits as prices slide",
-      "text": "OPEC+ (the big oil countries' group) met online on Sunday. It did not set new output limits for 2027. It will decide at its June meeting, or sooner if markets allow. Seven key members also agreed to stop their monthly meetings on output. Brent crude (the main world oil price) was on track to fall about 18% in November. That would be its first monthly fall since June. October averaged $125 a barrel. Traders expect too much oil, as sales from the Middle East recover. Cheaper oil can mean cheaper gas and shipping.",
+      "title": "Oil fell about a quarter in November as Gulf oil flows back",
+      "text": "Brent crude (the main world oil price) averaged $95 a barrel in November. That is about 24% below October's $125, its recent high. It is still 50% higher than a year ago. Oil shipped out of the Gulf was back above 80% of prewar levels in November, a Reuters report said. US oil stocks rose too. On Friday, Brent for February delivery was about $92. Cheaper oil can mean cheaper gas and shipping in the months ahead. But attacks near Iran could push it back up.",
       "sources": [
         {
           "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-gain-as-opec-delays-2027-production-decision/article71759722.ece",
-          "quote": "a decision on the required production levels for the subsequent period to be taken using the MSC assessment results at the 43rd OPEC and non-OPEC ministerial meeting on June 6, 2027, or earlier, if market conditions may permit"
+          "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-as-us-production-increases/article71775808.ece",
+          "quote": "loadings in the Gulf were above 80 per cent of pre-war levels in November"
         },
         {
-          "name": "Kommersant (Russian)",
-          "url": "https://www.kommersant.ru/doc/9145369",
-          "quote": "Они договорились завершить регулярные встречи по объемам добычи нефти"
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-as-us-production-increases/article71775808.ece",
+          "quote": "February Brent oil futures were at $92.11, down by 0.89 per cent"
         },
         {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1132298",
-          "quote": "По итогам ноября эти фьючерсы могут упасть на 18% и 19% соответственно, завершив месяц в минусе впервые с июня"
-        },
-        {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1132298",
-          "quote": "Давление на нефтяные цены последние время оказывают ожидания избытка предложения на рынке на фоне восстановления экспорта из стран Ближнего Востока"
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-as-us-production-increases/article71775808.ece",
+          "quote": "Commercial crude oil inventories increased 3.3 million barrels to 422.2 million barrels for the week ending November 27"
         }
       ],
       "facts": [
         {
           "s": "brent",
           "m": "last",
+          "v": 95,
+          "month": "2026-11"
+        },
+        {
+          "s": "brent",
+          "m": "fromPeak",
+          "v": -24
+        },
+        {
+          "s": "brent",
+          "m": "last",
           "v": 125,
           "month": "2026-10"
+        },
+        {
+          "s": "brent",
+          "m": "yoy",
+          "v": 50
         }
       ]
     },
     {
       "tag": "Trade",
-      "title": "Three more tankers hit mines near Iran, as peace offers float",
-      "text": "Iran's navy said three oil tankers hit mines in the Strait of Hormuz on Sunday. The Strait is the narrow sea lane out of the Gulf, a key oil route. Iran says it could reopen the Strait within two days if the US agrees to its terms. In Yemen, the Houthis (a Yemeni armed group) sent a peace plan to Saudi Arabia through Oman. It offers a full ceasefire on land, sea and air. Saudi Arabia has not replied yet. A deal could calm oil and shipping costs. More mines or attacks could push them back up.",
+      "title": "Attacks on ships in the Strait of Hormuz pick up again",
+      "text": "The Strait of Hormuz is the narrow sea lane out of the Gulf, a key oil route. Iran's Revolutionary Guards (its elite armed force) said three tankers hit mines there overnight on 4 December. Iran says the Strait stays closed until its seven demands are met. The US president says the US blockade of Iran's ports is working. The IMO (the UN's shipping agency) counts at least 150 attacks on ships in the nine months of the war. More attacks make shipping and insuring oil cost more.",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
-          "quote": "said three oil tankers exploded after hitting naval mines in the Strait of Hormuz on Sunday"
+          "name": "Kommersant (Russian)",
+          "url": "https://www.kommersant.ru/doc/9156473",
+          "quote": "Три танкера подорвались на минах в Ормузском проливе в ночь на 4 декабря"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says",
-          "quote": "described Iran's offer to reopen the Strait of Hormuz in two days if the US agrees to its terms as reasonable and balanced"
+          "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
+          "quote": "The Strait of Hormuz will remain closed until Iran's seven conditions are fully met."
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis",
-          "quote": "The proposal includes a comprehensive ceasefire on land, sea and air between Yemen and Saudi Arabia, as well as within Yemen."
+          "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
+          "quote": "kicking the hell out of Iran, with the best blockade in naval history"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis",
-          "quote": "There has been no comment yet from Oman or Saudi Arabia on the proposal from the Iran-affiliated group."
+          "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
+          "quote": "At least 150 incidents involving commercial vessels were confirmed by the International Maritime Organization (IMO) as of Wednesday"
         }
       ],
       "facts": []
     },
     {
-      "tag": "Farming",
-      "title": "India's wheat planting lags, while Argentina's harvest starts well",
-      "text": "India has planted about 12% less wheat than a year ago, as of 27 November. Scientists say planting after early December may mean smaller crops. A small drop in India's 2021-22 crop led to a ban on wheat sales abroad that began in 2022. Argentina's wheat harvest is off to a good start, though. In its main farm region, each field could give about 20% more grain than usual, the Rosario grain exchange says. World wheat cost 37% more in October than a year before. A good Argentine crop could ease that. A weak Indian one could add to it.",
+      "tag": "Food",
+      "title": "Russia sells half as much grain abroad, yet wheat gets cheaper",
+      "text": "Since July, Russia has sold about half as much grain abroad as a year earlier, its grain union says. Its wheat sales fell to about 10.8 million tonnes. Sales to Egypt, its top buyer, fell by more than half. Sales to China rose about sevenfold. Yet wheat got cheaper. It averaged $281 a tonne in November, down 15% in 3 months. Big harvests elsewhere help. Argentina expects its second-biggest wheat crop ever, about 24 million tonnes. Cheaper wheat can help bread prices in countries that buy most of their food abroad.",
       "sources": [
         {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/economy/agri-business/rabi-sowing-falls-9-wheat-acreage-down-12-mustard-3-up/article71760311.ece",
-          "quote": "The season's main crop, wheat, has been sown on 180.32 lh, down by 11.6 per cent from 204.04 lh a year ago"
+          "name": "Kommersant (Russian)",
+          "url": "https://www.kommersant.ru/doc/9148216",
+          "quote": "Россия отгрузила на экспорт 15,5 млн т зерновых и зернобобовых культур, что вдвое меньше, чем годом ранее"
         },
         {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/economy/agri-business/rabi-sowing-falls-9-wheat-acreage-down-12-mustard-3-up/article71760311.ece",
-          "quote": "Scientists said that any delay in planting beyond first week of December may lower the crop's yield."
+          "name": "Kommersant (Russian)",
+          "url": "https://www.kommersant.ru/doc/9148216",
+          "quote": "поставки пшеницы упали в 2,2 раза, до 10,8 млн т"
         },
         {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/economy/agri-business/rabi-sowing-falls-9-wheat-acreage-down-12-mustard-3-up/article71760311.ece",
-          "quote": "a marginal decline of less than 2 mt in the 2021-22 crop year led to a four-year export ban, which began in 2022"
+          "name": "Kommersant (Russian)",
+          "url": "https://www.kommersant.ru/doc/9148216",
+          "quote": "Лидирует Египет, но поставки туда упали в 2,2 раза, почти до 2,3 млн т. Далее следуют Иран (692 тыс. т), Нигерия (594 тыс. т), Кения (462 тыс. т) и Азербайджан (453,6 тыс. тонн). Выросли отгрузки в Мексику в 12 раз, в Южную Корею — в 8 раз, в Китай — в 7,3 раза"
         },
         {
           "name": "Bolsa de Comercio de Rosario (Spanish)",
-          "url": "https://www.bcr.com.ar/es/mercados/gea/seguimiento-de-cultivos/informe-semanal-zona-nucleo/trigo-202627-el-centro-sur",
-          "quote": "Se estima que el rinde promedio de la región podría ubicarse un 20% por encima de la media histórica"
+          "url": "https://www.bcr.com.ar/es/mercados/gea/estimaciones-nacionales-de-produccion/estimaciones",
+          "quote": "Medalla de plata para el trigo 2026/27: subcampeón en área sembrada, rinde y producción con 24,3 Mt"
         }
       ],
       "facts": [
         {
           "s": "wheat",
-          "m": "yoy",
-          "v": 37
+          "m": "last",
+          "v": 281
+        },
+        {
+          "s": "wheat",
+          "m": "ch3",
+          "v": -15
         }
       ]
     },
     {
       "tag": "Weather",
-      "title": "El Niño may be past its peak, but its harm is still ahead",
-      "text": "Australia's weather bureau says El Niño (the Pacific running warm) has cooled a little from its peak. It is still one of the strongest on record. Its harm to crops comes later, though. On Monday, the FAO (the UN's food agency) and the WFP (its food aid agency) warned about Mozambique. Hotter, drier weather is expected there. Mozambique has started early aid after drought warnings in 39 districts. Sugar cost 29% more in October than a year before. Cooking oil cost 18% more. After past strong El Niños, cooking oil usually got pricier the next year.",
+      "title": "El Niño lasts into 2027, but Argentina's farms got less rain",
+      "text": "The WMO (the UN's weather agency) says El Niño (the Pacific running warm) will last well into 2027. It gives an 80% chance that it lasts through May. A strong El Niño was expected to bring Argentina extra rain. But in November, rain in the east of its main farm region was 30% to 60% below normal. Its early maize is in very good shape. December rain will decide how it does. Australia's wheat harvest is mixed: good in the south, below average in the north-east.",
       "sources": [
         {
-          "name": "Bureau of Meteorology (Australia)",
-          "url": "https://www.bom.gov.au/climate/enso/",
-          "quote": "having cooled from its peak value of the event so far"
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/economy/agri-business/80-odds-of-el-nino-continuing-through-may-2027-says-wmo/article71772185.ece",
+          "quote": "The probability remains 90 per cent for the three-month February–April period and 80 per cent for March–May 2027"
         },
         {
-          "name": "Bureau of Meteorology (Australia)",
-          "url": "https://www.bom.gov.au/climate/enso/",
-          "quote": "While this event is tracking as one of the strongest El Niño events on record"
+          "name": "Bolsa de Comercio de Rosario (Spanish)",
+          "url": "https://www.bcr.com.ar/es/mercados/gea/seguimiento-de-cultivos/informe-semanal-zona-nucleo",
+          "quote": "Si bien el maíz temprano está en muy buenas condiciones, se acerca a su período crítico y los milímetros de diciembre serán determinantes para sostener su potencial"
         },
         {
-          "name": "WFP",
-          "url": "https://www.wfp.org/news/mozambique-activates-early-action-strong-el-nino-threatens-food-security-12-million-people",
-          "quote": "The Government of Mozambique has already activated anticipatory action after drought-risk thresholds were reached in 39 districts"
+          "name": "Bolsa de Comercio de Rosario (Spanish)",
+          "url": "https://www.bcr.com.ar/es/mercados/gea/seguimiento-de-cultivos/informe-semanal-zona-nucleo",
+          "quote": "Noviembre dejó un marcado déficit de lluvias en la franja este de la región pampeana, con registros entre 30 y 60% por debajo de los promedios históricos"
         },
         {
-          "name": "WFP",
-          "url": "https://www.wfp.org/news/mozambique-activates-early-action-strong-el-nino-threatens-food-security-12-million-people",
-          "quote": "The strong El Niño is expected to bring hotter and drier-than-average conditions across Mozambique."
+          "name": "GEOGLAM Crop Monitor",
+          "url": "https://www.cropmonitor.org/crop-monitor-for-amis",
+          "quote": "with above-average yields in South Australia and Victoria, while yields are below average in Queensland and northern New South Wales"
         }
       ],
-      "facts": [
-        {
-          "s": "fao_sugar",
-          "m": "yoy",
-          "v": 29
-        },
-        {
-          "s": "fao_oils",
-          "m": "yoy",
-          "v": 18
-        }
-      ]
+      "facts": []
     },
     {
-      "tag": "Metals",
-      "title": "Gold heads for a third monthly fall as rate rises loom",
-      "text": "Gold was about $3,660 an ounce on Monday. It was heading for its third monthly fall in a row. In October it averaged $4,105. Traders nearly all expect the Fed (the US central bank) to raise interest rates next week. Higher rates make gold, which pays no interest, less attractive. India's central bank is also expected to raise rates on Friday, to fight rising prices. Higher rates can slow spending, which can cool prices for metals and fuel.",
+      "tag": "Money",
+      "title": "India raises rates sharply, and gold bounces",
+      "text": "India's central bank raised its main interest rate by half a point on Friday, to 6%. That was more than expected. It wants to slow rising prices. Gold bounced this week, to about $3,735 an ounce. Some buyers moved into gold after a crash in Bitcoin and other crypto coins. November was still gold's third monthly fall in a row: it averaged $3,821. Traders expect the Fed (the US central bank) to raise rates next week. Higher rates usually make gold, which pays no interest, less attractive.",
       "sources": [
         {
           "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/gold/gold-poised-for-third-monthly-decline-us-jobs-data-in-focus/article71760203.ece",
-          "quote": "Gold prices are headed for a third consecutive monthly fall"
+          "url": "https://www.thehindubusinessline.com/economy/mpc-fires-bazooka-at-retail-inflation-increases-policy-repo-rate-by-50-bps/article71775838.ece",
+          "quote": "decided to fire the bazooka at the rising retail inflation by increasing policy repo rate by a large-than-expected 50 basis points"
         },
         {
           "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/gold/gold-poised-for-third-monthly-decline-us-jobs-data-in-focus/article71760203.ece",
-          "quote": "Spot gold rose 0.3% to $3,661.37 per ounce"
+          "url": "https://www.thehindubusinessline.com/economy/mpc-fires-bazooka-at-retail-inflation-increases-policy-repo-rate-by-50-bps/article71775838.ece",
+          "quote": "the policy repo rate is now at 6 per cent against 5.50 per cent earlier"
         },
         {
           "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/gold/gold-poised-for-third-monthly-decline-us-jobs-data-in-focus/article71760203.ece",
-          "quote": "Markets nearly fully expect the Fed to raise rates at next week's policy meeting"
+          "url": "https://www.thehindubusinessline.com/markets/gold/gold-holds-gains-as-ai-driven-crypto-rout-revives-haven-demand/article71775756.ece",
+          "quote": "Gold held gains as traders sought haven assets following a rout in Bitcoin and other cryptocurrencies, putting it on track for a second weekly advance. Bullion traded near $3,735 an ounce"
         },
         {
           "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/economy/india-growth-seen-near-8-again-with-more-rate-hikes-ahead/article71759590.ece",
-          "quote": "The RBI is widely expected to raise interest rates by a quarter percentage point for a second straight meeting on Friday."
+          "url": "https://www.thehindubusinessline.com/markets/gold/gold-holds-gains-as-ai-driven-crypto-rout-revives-haven-demand/article71775756.ece",
+          "quote": "traders price in three rate hikes by the Federal Reserve this cycle, including one next week"
         }
       ],
       "facts": [
         {
           "s": "gold",
           "m": "last",
-          "v": 4105,
-          "month": "2026-10"
+          "v": 3821
         }
       ]
     }
@@ -183,97 +205,96 @@
     {
       "topic": "oil",
       "status": "covered",
-      "note": "OPEC+ put off 2027 output limits to June; Brent set for a big November fall. Iraq wants a higher quota.",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-gain-as-opec-delays-2027-production-decision/article71759722.ece"
+      "note": "Brent averaged $95 in November; Gulf oil loadings above 80% of prewar levels; US stocks up.",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-as-us-production-increases/article71775808.ece"
     },
     {
       "topic": "gas-fertilizer",
       "status": "quiet",
-      "note": "An engineering firm says many countries are building their own fertilizer plants. No big urea price news reached.",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/fertilizer-sector-has-entered-a-supercycle-as-nations-try-to-ensure-food-security-says-top-kbr-official/article71758576.ece"
+      "note": "India's urea sales since October are 3% below last year; DAP sales up in November. No big world urea news.",
+      "url": "https://www.thehindubusinessline.com/economy/dap-sales-surge-17-in-november-but-farmers-lift-5-less-urea/article71776968.ece"
     },
     {
       "topic": "enso",
       "status": "covered",
-      "note": "Australia's BoM says El Niño cooled a little from its peak but is still one of the strongest. NOAA site blocked.",
-      "url": "https://www.bom.gov.au/climate/enso/"
+      "note": "WMO: El Niño lasts well into 2027, 80% chance through March-May. NOAA site blocked.",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/80-odds-of-el-nino-continuing-through-may-2027-says-wmo/article71772185.ece"
     },
     {
       "topic": "southeast-asia",
       "status": "quiet",
-      "note": "Palm oil fell about 1% on Monday; Malaysia's November exports dropped about 10-13%. No new Indonesian rule.",
-      "url": "https://internasional.kontan.co.id/news/stok-india-dan-china-tinggi-harga-cpo-malaysia-turun-097"
+      "note": "Indonesia's new palm oil export body says sales to India will flow as usual. MPOB site blocked; no new rice rule found.",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/indonesias-dsi-assures-indian-buyers-of-uninterrupted-palm-oil-trade/article71764508.ece"
     },
     {
       "topic": "south-asia",
-      "status": "covered",
-      "note": "India's wheat planting is about 12% behind last year as of 27 Nov. No rice tax decision found.",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/rabi-sowing-falls-9-wheat-acreage-down-12-mustard-3-up/article71760311.ece"
+      "status": "quiet",
+      "note": "India's government rice buying is down about 10% after a weaker crop. No rice export tax decision found.",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-rice-procurement-drops-10-but-punjab-supplies-23-more-to-centre/article71768076.ece"
     },
     {
       "topic": "black-sea",
-      "status": "quiet",
-      "note": "Russia says it hit a cargo ship near Odesa. No new Russian wheat tax, quota or ban found.",
-      "url": "https://www.interfax.ru/world/1132338"
+      "status": "covered",
+      "note": "Russia's grain sales abroad since July are half of last year's; wheat down 2.2 times. No new tax or ban found.",
+      "url": "https://www.kommersant.ru/doc/9148216"
     },
     {
       "topic": "americas",
       "status": "covered",
-      "note": "Argentina's wheat harvest starts with good yields; soybean planting nearly done. CONAB blocked.",
-      "url": "https://www.bcr.com.ar/es/mercados/gea/seguimiento-de-cultivos/informe-semanal-zona-nucleo/trigo-202627-el-centro-sur"
+      "note": "Argentina: dry November in the east of the main farm region; record-level wheat crop. US and Brazil: nothing big found.",
+      "url": "https://www.bcr.com.ar/es/mercados/gea/seguimiento-de-cultivos/informe-semanal-zona-nucleo"
     },
     {
       "topic": "australia",
-      "status": "quiet",
-      "note": "No Australian wheat news could be opened (farm press blocked). BoM long-range page opened; nothing new.",
-      "url": "https://www.bom.gov.au/climate/ahead/"
+      "status": "covered",
+      "note": "Crop Monitor: wheat yields above average in the south, below average in Queensland and northern NSW.",
+      "url": "https://www.cropmonitor.org/crop-monitor-for-amis"
     },
     {
       "topic": "china",
-      "status": "quiet",
-      "note": "High palm oil stocks in China and India may slow new buying. No new soybean deal found.",
-      "url": "https://internasional.kontan.co.id/news/stok-india-dan-china-tinggi-harga-cpo-malaysia-turun-097"
+      "status": "covered",
+      "note": "Russian wheat sales to China rose 7.3 times since July. No new soybean deal found.",
+      "url": "https://www.kommersant.ru/doc/9148216"
     },
     {
       "topic": "importers",
       "status": "covered",
-      "note": "FAO and WFP say El Niño threatens Mozambique's food; early aid started in 39 districts.",
-      "url": "https://www.wfp.org/news/mozambique-activates-early-action-strong-el-nino-threatens-food-security-12-million-people"
+      "note": "Egypt bought far less Russian wheat since July (down 2.2 times).",
+      "url": "https://www.kommersant.ru/doc/9148216"
     },
     {
       "topic": "shipping",
       "status": "covered",
-      "note": "Iran says three more tankers hit mines in Hormuz. Houthis claim attacks on Jeddah port.",
-      "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says"
+      "note": "Three more tankers hit mines in Hormuz on 4 Dec; 150+ ship attacks confirmed by the IMO.",
+      "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"
     },
     {
       "topic": "reports",
-      "status": "quiet",
-      "note": "No new FAO or USDA report found since 27 Nov (both sites blocked). FAO's food index is due 4 Dec.",
-      "url": "https://www.wfp.org/news"
+      "status": "covered",
+      "note": "GEOGLAM Crop Monitor for AMIS out 3 Dec: crops mostly favourable. FAO index out 4 Dec, but fao.org blocked.",
+      "url": "https://www.cropmonitor.org/crop-monitor-for-amis"
     },
     {
       "topic": "metals",
       "status": "covered",
-      "note": "Gold heads for a third monthly fall; silver near $44. Copper news not found this run.",
-      "url": "https://www.thehindubusinessline.com/markets/gold/gold-poised-for-third-monthly-decline-us-jobs-data-in-focus/article71760203.ece"
+      "note": "Gold bounced this week after a crypto crash; silver near $46. No copper news found.",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-holds-gains-as-ai-driven-crypto-rout-revives-haven-demand/article71775756.ece"
     },
     {
       "topic": "money",
       "status": "covered",
-      "note": "Fed hike nearly fully expected next week; India's central bank expected to hike on Friday.",
-      "url": "https://www.thehindubusinessline.com/economy/india-growth-seen-near-8-again-with-more-rate-hikes-ahead/article71759590.ece"
+      "note": "India's central bank raised rates by half a point to 6%. A Fed hike is expected next week.",
+      "url": "https://www.thehindubusinessline.com/economy/mpc-fires-bazooka-at-retail-inflation-increases-policy-repo-rate-by-50-bps/article71775838.ece"
     },
     {
       "topic": "politics",
-      "status": "covered",
-      "note": "Houthis sent a peace plan to the Saudis. US-India trade talks began. Spain's right-wing parties won its election.",
-      "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis"
+      "status": "quiet",
+      "note": "US and Indian officials held three days of trade talks, called positive. No deal yet.",
+      "url": "https://www.thehindubusinessline.com/economy/india-us-hold-positive-forward-looking-talks-on-trade-pact/article71772159.ece"
     }
   ],
   "watch": [
-    "World food prices for November (FAO Food Price Index), Fri 4 Dec",
-    "US jobs data, Fri 4 Dec; India's central bank rate decision the same day",
+    "US jobs data for November, Fri 4 Dec",
     "The Fed (the US central bank) decides on rates, 8-9 Dec",
     "The end of the US-China trade truce, 10 Jan"
   ]
