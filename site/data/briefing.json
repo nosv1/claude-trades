@@ -1,128 +1,183 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "by": "Claude",
-  "headline": "Oil ended November about a quarter cheaper than in October, but tanker attacks near Iran are rising again.",
-  "summary": "Oil ended November about a quarter cheaper than in October, as oil from the Gulf flows back. But attacks on tankers near Iran are picking up again. Russia is selling half as much grain abroad, yet wheat got cheaper as big harvests come in elsewhere. India raised interest rates sharply, and the US may follow next week.",
-  "lookback": "Oil fell even more than the last read expected. Brent averaged $95 a barrel in November, about 24% below October's $125. Gold did have its third monthly fall, but it bounced this week. India's central bank raised rates on Friday, as expected, but by more than most guessed. Tankers kept hitting mines near Iran, and the Strait is still closed. We found no Saudi reply to the Houthi peace plan yet. The FAO put out November food prices on Friday, but its site was blocked for us, so they wait for the next read.",
+  "headline": "World food prices dipped again in November, led by cheaper sugar, but tanker attacks off the UAE are spreading.",
+  "summary": "World food prices fell a little in November, for the second month in a row. Sugar led the drop. But attacks on tankers have spread to the ports off the UAE, and oil rose on Monday. In the US, jobs fell in November. Yet the Fed (the US central bank) is still expected to raise rates this week.",
+  "lookback": "Tanker attacks did keep rising, as the last read warned. Up to six tankers may have been hit off the UAE in two days, and Brent crude rose a little on Monday. The US jobs report on Friday was a surprise: the US lost jobs in November. A Fed rate rise is still expected on 9 December. Gold hit a two-week high on Friday, then dipped. The FAO food numbers we couldn't reach are now in our data: food prices fell a little, to 132 points. We found no news on the US-China trade truce.",
   "summary_facts": [],
   "lookback_facts": [
     {
-      "s": "brent",
+      "s": "fao_food",
       "m": "last",
-      "v": 95,
+      "v": 132,
       "month": "2026-11"
-    },
-    {
-      "s": "brent",
-      "m": "fromPeak",
-      "v": -24
-    },
-    {
-      "s": "brent",
-      "m": "last",
-      "v": 125,
-      "month": "2026-10"
     }
   ],
   "items": [
     {
-      "tag": "Energy",
-      "title": "Oil fell about a quarter in November as Gulf oil flows back",
-      "text": "Brent crude (the main world oil price) averaged $95 a barrel in November. That is about 24% below October's $125, its recent high. It is still 50% higher than a year ago. Oil shipped out of the Gulf was back above 80% of prewar levels in November, a Reuters report said. US oil stocks rose too. On Friday, Brent for February delivery was about $92. Cheaper oil can mean cheaper gas and shipping in the months ahead. But attacks near Iran could push it back up.",
+      "tag": "Food",
+      "title": "World food prices dip again, led by cheaper sugar",
+      "text": "The FAO Food Price Index (the UN's monthly gauge of world food prices) fell to 132 points in November. That is its second monthly drop in a row. It is still 5% higher than a year ago. Sugar led the fall, down about a tenth in one month. Brazil's money, the real, got weaker, so its sugar mills sold more abroad. The real is about 10% weaker against the dollar than 3 months ago. Maize got cheaper too, as the new US harvest came in. Sugar still costs 24% more than a year ago. Cheaper sugar and grain can help grocery prices in the months ahead.",
       "sources": [
         {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-as-us-production-increases/article71775808.ece",
-          "quote": "loadings in the Gulf were above 80 per cent of pre-war levels in November"
+          "name": "Interfax (Russian)",
+          "url": "https://www.interfax.ru/world/1133431",
+          "quote": "Индекс продовольственных цен ФАО в минувшем месяце составил 132 пункта, что на 1,7 пункта (на 1,3%) ниже, чем в октябре"
         },
         {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-as-us-production-increases/article71775808.ece",
-          "quote": "February Brent oil futures were at $92.11, down by 0.89 per cent"
+          "name": "Interfax (Russian)",
+          "url": "https://www.interfax.ru/world/1133431",
+          "quote": "Индекс цен на сахар в ноябре был на 9,7% ниже, чем в октябре, после четырех месяцев непрерывного роста"
         },
         {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-as-us-production-increases/article71775808.ece",
-          "quote": "Commercial crude oil inventories increased 3.3 million barrels to 422.2 million barrels for the week ending November 27"
+          "name": "Interfax (Russian)",
+          "url": "https://www.interfax.ru/world/1133431",
+          "quote": "ослаблением курса бразильского реала по отношению к доллару США, на фоне которого бразильские производители сахара стали наращивать объемы продаж"
+        },
+        {
+          "name": "Interfax (Russian)",
+          "url": "https://www.interfax.ru/world/1133431",
+          "quote": "мировые цены на кукурузу резко снизились под влиянием поступления на рынок нового урожая"
         }
       ],
       "facts": [
         {
-          "s": "brent",
+          "s": "fao_food",
           "m": "last",
-          "v": 95,
+          "v": 132,
           "month": "2026-11"
         },
         {
-          "s": "brent",
-          "m": "fromPeak",
-          "v": -24
-        },
-        {
-          "s": "brent",
-          "m": "last",
-          "v": 125,
-          "month": "2026-10"
-        },
-        {
-          "s": "brent",
+          "s": "fao_food",
           "m": "yoy",
-          "v": 50
+          "v": 5
+        },
+        {
+          "s": "brl",
+          "m": "ch3",
+          "v": 10
+        },
+        {
+          "s": "fao_sugar",
+          "m": "yoy",
+          "v": 24
         }
       ]
     },
     {
       "tag": "Trade",
-      "title": "Attacks on ships in the Strait of Hormuz pick up again",
-      "text": "The Strait of Hormuz is the narrow sea lane out of the Gulf, a key oil route. Iran's Revolutionary Guards (its elite armed force) said three tankers hit mines there overnight on 4 December. Iran says the Strait stays closed until its seven demands are met. The US president says the US blockade of Iran's ports is working. The IMO (the UN's shipping agency) counts at least 150 attacks on ships in the nine months of the war. More attacks make shipping and insuring oil cost more.",
+      "title": "Tanker attacks spread to the UAE coast, and Qatar's gas stays stuck",
+      "text": "Up to six tankers may have been hit off the east coast of the UAE in about two days, a shipping security firm says. These ports sit just outside the Strait of Hormuz, the narrow sea lane out of the Gulf. Brent crude (the main world oil price) rose about 1.5% on Monday, to about $93 a barrel for February. Qatar, a big seller of LNG (natural gas cooled to a liquid for ships), will keep delaying deliveries while Hormuz shipping is disrupted. Gas is the main input for urea (the most common fertilizer). OPEC+ (the big oil countries' group) will keep its output limits unchanged from January.",
       "sources": [
         {
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/economy/logistics/india-supertanker-among-vessels-attacked-off-uae-over-the-weekend/article71785682.ece",
+          "quote": "A total of six tanker attacks potentially occurred off the eastern coastline of the United Arab Emirates within about 48 hours"
+        },
+        {
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-gain-on-fresh-reports-of-attacks-on-vessels/article71785727.ece",
+          "quote": "February Brent oil futures were at $93.01, up by 1.51 per cent"
+        },
+        {
           "name": "Kommersant (Russian)",
-          "url": "https://www.kommersant.ru/doc/9156473",
-          "quote": "Три танкера подорвались на минах в Ормузском проливе в ночь на 4 декабря"
+          "url": "https://www.kommersant.ru/doc/9164413",
+          "quote": "будет периодически продлевать режим форс-мажора в отношении поставок сжиженного природного газа (СПГ) в зависимости от ситуации с судоходством в Ормузском проливе"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
-          "quote": "The Strait of Hormuz will remain closed until Iran's seven conditions are fully met."
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
-          "quote": "kicking the hell out of Iran, with the best blockade in naval history"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
-          "quote": "At least 150 incidents involving commercial vessels were confirmed by the International Maritime Organization (IMO) as of Wednesday"
+          "name": "Kommersant (Russian)",
+          "url": "https://www.kommersant.ru/doc/9164671",
+          "quote": "Страны ОПЕК+ сохранят действующие квоты на добычу нефти с января 2027 года до принятия нового решения"
         }
       ],
       "facts": []
     },
     {
-      "tag": "Food",
-      "title": "Russia sells half as much grain abroad, yet wheat gets cheaper",
-      "text": "Since July, Russia has sold about half as much grain abroad as a year earlier, its grain union says. Its wheat sales fell to about 10.8 million tonnes. Sales to Egypt, its top buyer, fell by more than half. Sales to China rose about sevenfold. Yet wheat got cheaper. It averaged $281 a tonne in November, down 15% in 3 months. Big harvests elsewhere help. Argentina expects its second-biggest wheat crop ever, about 24 million tonnes. Cheaper wheat can help bread prices in countries that buy most of their food abroad.",
+      "tag": "Money",
+      "title": "US jobs fall, but a Fed rate rise is still expected",
+      "text": "The US lost jobs in November, which surprised traders. They now expect two more rate rises in 2027, not three. But they still see about a 95% chance that the Fed (the US central bank) raises rates this Wednesday. Gold hit a two-week high on Friday. The US dollar has also grown stronger, for example against Indonesia's rupiah. That makes imports like soybeans cost more there, so Indonesia may pay part of the import tax on them. China's central bank bought gold for the 25th month in a row.",
       "sources": [
         {
-          "name": "Kommersant (Russian)",
-          "url": "https://www.kommersant.ru/doc/9148216",
-          "quote": "Россия отгрузила на экспорт 15,5 млн т зерновых и зернобобовых культур, что вдвое меньше, чем годом ранее"
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/markets/gold/gold-falls-as-firm-dollar-shifts-focus-to-fed-meeting/article71785728.ece",
+          "quote": "Bullion hit an over two-week high on Friday after data showed the US economy unexpectedly shed jobs in November, with markets pricing short-term interest-rate futures for two further quarter-point rate hikes in 2027 after the data, not three as before the report"
+        },
+        {
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/markets/gold/gold-falls-as-firm-dollar-shifts-focus-to-fed-meeting/article71785728.ece",
+          "quote": "Markets are pricing in a 95 per cent chance of a 25-basis-point hike at this week's policy meeting"
+        },
+        {
+          "name": "Kontan (Indonesian)",
+          "url": "https://industri.kontan.co.id/news/harga-kedelai-mencekik-kemenperin-kaji-bea-masuk-impor-ditanggung-pemerintah",
+          "quote": "menyiapkan opsi relaksasi bea masuk impor bahan baku kedelai di tengah tekanan kenaikan harga yang dipengaruhi penguatan dolar Amerika Serikat (AS) terhadap rupiah"
+        },
+        {
+          "name": "Interfax (Russian)",
+          "url": "https://www.interfax.ru/business/1133798",
+          "quote": "НБК покупал золото 25-й месяц подряд"
+        }
+      ],
+      "facts": []
+    },
+    {
+      "tag": "Weather",
+      "title": "El Niño's dry spell cuts India's cotton crop",
+      "text": "India's cotton crop is set to be its smallest since 2005/06, a government panel says. India had its least rain in more than a decade, and El Niño (the Pacific running warm) is blamed. So India expects to buy a record amount of cotton abroad. That can push up world cotton prices, and later the cost of clothes. In the three months to November, the key part of the Pacific ran 2.7°C warmer than usual. Australia's weather bureau calls it one of the strongest El Niños on record. Most models expect it to peak in December or January.",
+      "sources": [
+        {
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-cotton-imports-set-to-hit-record-as-el-nino-slashes-output/article71785916.ece",
+          "quote": "India's cotton imports are headed for a record as El Niño-induced drought pushes domestic output to a two-decade low"
+        },
+        {
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-cotton-imports-set-to-hit-record-as-el-nino-slashes-output/article71785916.ece",
+          "quote": "Production is likely to fall 11.2 per cent to 24.87 million bales, its lowest since 2005/06, as the lowest rainfall in more than a decade curbed yields"
+        },
+        {
+          "name": "Bureau of Meteorology",
+          "url": "https://www.bom.gov.au/climate/enso/",
+          "quote": "this event is tracking as one of the strongest El Niño events on record"
+        },
+        {
+          "name": "Bureau of Meteorology",
+          "url": "https://www.bom.gov.au/climate/enso/",
+          "quote": "Most models, including the bureau's, forecast the warming in the tropical Pacific to peak in December or January"
+        }
+      ],
+      "facts": [
+        {
+          "s": "oni",
+          "m": "last",
+          "v": 2.7
+        }
+      ]
+    },
+    {
+      "tag": "Food",
+      "title": "Iran is now the top buyer of Russian grain",
+      "text": "Iran is now the biggest buyer of Russian grain this season, which began in July, Russia's grain group says. Its Russian grain buying is up 12% this year. Iran expects to buy about 12.8 million tonnes of grain abroad this season, mostly maize. An earlier count still had Egypt first, though its purchases fell by more than half. So the ranking depends on whose numbers you use. Wheat averaged $281 a tonne in November, 14% more than a year ago.",
+      "sources": [
+        {
+          "name": "Interfax (Russian)",
+          "url": "https://www.interfax.ru/business/1133852",
+          "quote": "Иран занял первую строчку в рейтинге крупнейших покупателей российского зерна"
+        },
+        {
+          "name": "Interfax (Russian)",
+          "url": "https://www.interfax.ru/business/1133852",
+          "quote": "поставки на иранский рынок увеличились на 12%"
+        },
+        {
+          "name": "Interfax (Russian)",
+          "url": "https://www.interfax.ru/business/1133852",
+          "quote": "импорт страны оценивается в 12,8 млн тонн, в том числе 8,5 млн тонн кукурузы"
         },
         {
           "name": "Kommersant (Russian)",
           "url": "https://www.kommersant.ru/doc/9148216",
-          "quote": "поставки пшеницы упали в 2,2 раза, до 10,8 млн т"
-        },
-        {
-          "name": "Kommersant (Russian)",
-          "url": "https://www.kommersant.ru/doc/9148216",
-          "quote": "Лидирует Египет, но поставки туда упали в 2,2 раза, почти до 2,3 млн т. Далее следуют Иран (692 тыс. т), Нигерия (594 тыс. т), Кения (462 тыс. т) и Азербайджан (453,6 тыс. тонн). Выросли отгрузки в Мексику в 12 раз, в Южную Корею — в 8 раз, в Китай — в 7,3 раза"
-        },
-        {
-          "name": "Bolsa de Comercio de Rosario (Spanish)",
-          "url": "https://www.bcr.com.ar/es/mercados/gea/estimaciones-nacionales-de-produccion/estimaciones",
-          "quote": "Medalla de plata para el trigo 2026/27: subcampeón en área sembrada, rinde y producción con 24,3 Mt"
+          "quote": "Лидирует Египет, но поставки туда упали в 2,2 раза"
         }
       ],
       "facts": [
@@ -133,70 +188,8 @@
         },
         {
           "s": "wheat",
-          "m": "ch3",
-          "v": -15
-        }
-      ]
-    },
-    {
-      "tag": "Weather",
-      "title": "El Niño lasts into 2027, but Argentina's farms got less rain",
-      "text": "The WMO (the UN's weather agency) says El Niño (the Pacific running warm) will last well into 2027. It gives an 80% chance that it lasts through May. A strong El Niño was expected to bring Argentina extra rain. But in November, rain in the east of its main farm region was 30% to 60% below normal. Its early maize is in very good shape. December rain will decide how it does. Australia's wheat harvest is mixed: good in the south, below average in the north-east.",
-      "sources": [
-        {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/economy/agri-business/80-odds-of-el-nino-continuing-through-may-2027-says-wmo/article71772185.ece",
-          "quote": "The probability remains 90 per cent for the three-month February–April period and 80 per cent for March–May 2027"
-        },
-        {
-          "name": "Bolsa de Comercio de Rosario (Spanish)",
-          "url": "https://www.bcr.com.ar/es/mercados/gea/seguimiento-de-cultivos/informe-semanal-zona-nucleo",
-          "quote": "Si bien el maíz temprano está en muy buenas condiciones, se acerca a su período crítico y los milímetros de diciembre serán determinantes para sostener su potencial"
-        },
-        {
-          "name": "Bolsa de Comercio de Rosario (Spanish)",
-          "url": "https://www.bcr.com.ar/es/mercados/gea/seguimiento-de-cultivos/informe-semanal-zona-nucleo",
-          "quote": "Noviembre dejó un marcado déficit de lluvias en la franja este de la región pampeana, con registros entre 30 y 60% por debajo de los promedios históricos"
-        },
-        {
-          "name": "GEOGLAM Crop Monitor",
-          "url": "https://www.cropmonitor.org/crop-monitor-for-amis",
-          "quote": "with above-average yields in South Australia and Victoria, while yields are below average in Queensland and northern New South Wales"
-        }
-      ],
-      "facts": []
-    },
-    {
-      "tag": "Money",
-      "title": "India raises rates sharply, and gold bounces",
-      "text": "India's central bank raised its main interest rate by half a point on Friday, to 6%. That was more than expected. It wants to slow rising prices. Gold bounced this week, to about $3,735 an ounce. Some buyers moved into gold after a crash in Bitcoin and other crypto coins. November was still gold's third monthly fall in a row: it averaged $3,821. Traders expect the Fed (the US central bank) to raise rates next week. Higher rates usually make gold, which pays no interest, less attractive.",
-      "sources": [
-        {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/economy/mpc-fires-bazooka-at-retail-inflation-increases-policy-repo-rate-by-50-bps/article71775838.ece",
-          "quote": "decided to fire the bazooka at the rising retail inflation by increasing policy repo rate by a large-than-expected 50 basis points"
-        },
-        {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/economy/mpc-fires-bazooka-at-retail-inflation-increases-policy-repo-rate-by-50-bps/article71775838.ece",
-          "quote": "the policy repo rate is now at 6 per cent against 5.50 per cent earlier"
-        },
-        {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/gold/gold-holds-gains-as-ai-driven-crypto-rout-revives-haven-demand/article71775756.ece",
-          "quote": "Gold held gains as traders sought haven assets following a rout in Bitcoin and other cryptocurrencies, putting it on track for a second weekly advance. Bullion traded near $3,735 an ounce"
-        },
-        {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/gold/gold-holds-gains-as-ai-driven-crypto-rout-revives-haven-demand/article71775756.ece",
-          "quote": "traders price in three rate hikes by the Federal Reserve this cycle, including one next week"
-        }
-      ],
-      "facts": [
-        {
-          "s": "gold",
-          "m": "last",
-          "v": 3821
+          "m": "yoy",
+          "v": 14
         }
       ]
     }
@@ -205,97 +198,98 @@
     {
       "topic": "oil",
       "status": "covered",
-      "note": "Brent averaged $95 in November; Gulf oil loadings above 80% of prewar levels; US stocks up.",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-as-us-production-increases/article71775808.ece"
+      "note": "Brent for February up about 1.5% on Monday after more tanker attacks; Houthis hit a Saudi power plant.",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-gain-on-fresh-reports-of-attacks-on-vessels/article71785727.ece"
     },
     {
       "topic": "gas-fertilizer",
-      "status": "quiet",
-      "note": "India's urea sales since October are 3% below last year; DAP sales up in November. No big world urea news.",
-      "url": "https://www.thehindubusinessline.com/economy/dap-sales-surge-17-in-november-but-farmers-lift-5-less-urea/article71776968.ece"
+      "status": "covered",
+      "note": "Qatar will keep extending force majeure on LNG while Hormuz shipping is disrupted. No big urea news.",
+      "url": "https://www.kommersant.ru/doc/9164413"
     },
     {
       "topic": "enso",
       "status": "covered",
-      "note": "WMO: El Niño lasts well into 2027, 80% chance through March-May. NOAA site blocked.",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/80-odds-of-el-nino-continuing-through-may-2027-says-wmo/article71772185.ece"
+      "note": "BoM: one of the strongest El Niños on record, likely peaking in December or January. NOAA blocked.",
+      "url": "https://www.bom.gov.au/climate/enso/"
     },
     {
       "topic": "southeast-asia",
       "status": "quiet",
-      "note": "Indonesia's new palm oil export body says sales to India will flow as usual. MPOB site blocked; no new rice rule found.",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/indonesias-dsi-assures-indian-buyers-of-uninterrupted-palm-oil-trade/article71764508.ece"
+      "note": "Malaysian palm oil jumped on 2 Dec on a weak ringgit and pricier crude. Indonesia's new export fee is due in December.",
+      "url": "https://internasional.kontan.co.id/news/harga-cpo-malaysia-melonjak-309-ringgit-melemah-dan-minyak-dunia-menguat"
     },
     {
       "topic": "south-asia",
-      "status": "quiet",
-      "note": "India's government rice buying is down about 10% after a weaker crop. No rice export tax decision found.",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-rice-procurement-drops-10-but-punjab-supplies-23-more-to-centre/article71768076.ece"
+      "status": "covered",
+      "note": "India's cotton crop at a two-decade low after El Niño drought; record imports expected. No rice export tax decision found.",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-cotton-imports-set-to-hit-record-as-el-nino-slashes-output/article71785916.ece"
     },
     {
       "topic": "black-sea",
       "status": "covered",
-      "note": "Russia's grain sales abroad since July are half of last year's; wheat down 2.2 times. No new tax or ban found.",
-      "url": "https://www.kommersant.ru/doc/9148216"
+      "note": "Iran is now the top buyer of Russian grain this season. No new Russian wheat tax or ban found.",
+      "url": "https://www.interfax.ru/business/1133852"
     },
     {
       "topic": "americas",
-      "status": "covered",
-      "note": "Argentina: dry November in the east of the main farm region; record-level wheat crop. US and Brazil: nothing big found.",
+      "status": "quiet",
+      "note": "Argentina: wheat yields about 20% above average; early maize very good but water reserves tight. No big US or Brazil news.",
       "url": "https://www.bcr.com.ar/es/mercados/gea/seguimiento-de-cultivos/informe-semanal-zona-nucleo"
     },
     {
       "topic": "australia",
-      "status": "covered",
-      "note": "Crop Monitor: wheat yields above average in the south, below average in Queensland and northern NSW.",
-      "url": "https://www.cropmonitor.org/crop-monitor-for-amis"
+      "status": "quiet",
+      "note": "Crop Monitor (December): harvest going on, yields above average in the south, below in Queensland. ABARES site blocked.",
+      "url": "https://www.cropmonitor.org/global-crop-monitor-202612"
     },
     {
       "topic": "china",
       "status": "covered",
-      "note": "Russian wheat sales to China rose 7.3 times since July. No new soybean deal found.",
-      "url": "https://www.kommersant.ru/doc/9148216"
+      "note": "China's central bank bought gold for a 25th month. Politburo vows to keep economic support in 2027. November soy data not out.",
+      "url": "https://www.interfax.ru/business/1133798"
     },
     {
       "topic": "importers",
       "status": "covered",
-      "note": "Egypt bought far less Russian wheat since July (down 2.2 times).",
-      "url": "https://www.kommersant.ru/doc/9148216"
+      "note": "Iran's grain imports this season put at 12.8 million tonnes; Russian sales there up 12%.",
+      "url": "https://www.interfax.ru/business/1133852"
     },
     {
       "topic": "shipping",
       "status": "covered",
-      "note": "Three more tankers hit mines in Hormuz on 4 Dec; 150+ ship attacks confirmed by the IMO.",
-      "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"
+      "note": "Up to six tanker attacks off the UAE's east coast in 48 hours. Maersk restarts an India-Saudi Red Sea service.",
+      "url": "https://www.thehindubusinessline.com/economy/logistics/india-supertanker-among-vessels-attacked-off-uae-over-the-weekend/article71785682.ece"
     },
     {
       "topic": "reports",
       "status": "covered",
-      "note": "GEOGLAM Crop Monitor for AMIS out 3 Dec: crops mostly favourable. FAO index out 4 Dec, but fao.org blocked.",
-      "url": "https://www.cropmonitor.org/crop-monitor-for-amis"
+      "note": "FAO Food Price Index for November: down 1.3% from October, sugar down 9.7%. fao.org blocked; read via Interfax.",
+      "url": "https://www.interfax.ru/world/1133431"
     },
     {
       "topic": "metals",
       "status": "covered",
-      "note": "Gold bounced this week after a crypto crash; silver near $46. No copper news found.",
-      "url": "https://www.thehindubusinessline.com/markets/gold/gold-holds-gains-as-ai-driven-crypto-rout-revives-haven-demand/article71775756.ece"
+      "note": "Gold hit a two-week high Friday after weak US jobs, then dipped Monday; silver near $46. No copper news found.",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-falls-as-firm-dollar-shifts-focus-to-fed-meeting/article71785728.ece"
     },
     {
       "topic": "money",
       "status": "covered",
-      "note": "India's central bank raised rates by half a point to 6%. A Fed hike is expected next week.",
-      "url": "https://www.thehindubusinessline.com/economy/mpc-fires-bazooka-at-retail-inflation-increases-policy-repo-rate-by-50-bps/article71775838.ece"
+      "note": "US lost jobs in November; markets still see a 95% chance of a Fed hike on 9 Dec. Dollar near its year high.",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-falls-as-firm-dollar-shifts-focus-to-fed-meeting/article71785728.ece"
     },
     {
       "topic": "politics",
       "status": "quiet",
-      "note": "US and Indian officials held three days of trade talks, called positive. No deal yet.",
-      "url": "https://www.thehindubusinessline.com/economy/india-us-hold-positive-forward-looking-talks-on-trade-pact/article71772159.ece"
+      "note": "EU says it has offered no easing of Russia sanctions before peace talks have an agenda. India and Canada aim for a trade deal.",
+      "url": "https://www.interfax.ru/business/1133907"
     }
   ],
   "watch": [
-    "US jobs data for November, Fri 4 Dec",
-    "The Fed (the US central bank) decides on rates, 8-9 Dec",
+    "The Fed (the US central bank) decides on rates, Wed 9 Dec",
+    "US consumer prices for November (the main inflation number), Thu 10 Dec",
+    "India and Canada aim to finish a trade deal, 11-12 Dec",
     "The end of the US-China trade truce, 10 Jan"
   ]
 }

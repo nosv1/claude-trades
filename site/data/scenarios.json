@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "by": "Claude",
   "note": "If-this-then-that chains that have happened before. Steps with a 'check' light up from the data; steps without one are news to watch for. Likelihoods are best guesses from the history given.",
   "scenarios": [
@@ -7,7 +7,7 @@
       "id": "elnino",
       "title": "El Niño dries out Asia's harvests",
       "likelihood": "likely",
-      "why": "El Niño is one of the strongest on record. The WMO (the UN's weather agency) gives an 80% chance it lasts through May 2027, and its harm to crops comes later. Sugar is up 28% in 3 months. Palm oil is piled up in storage for now, so its rise, if it comes, is more likely in 2027.",
+      "why": "El Niño is one of the strongest on record, and its harm to crops comes later. India's cotton crop is its smallest in 20 years after very weak rains. Sugar fell in November as Brazil sold more, but it still costs 24% more than a year ago. Palm oil is piled up in storage for now, so its rise, if it comes, is more likely in 2027.",
       "horizon": "Now to late 2027",
       "steps": [
         {
@@ -137,7 +137,7 @@
       "id": "oilfood",
       "title": "Expensive oil spreads to food",
       "likelihood": "possible",
-      "why": "Oil alone isn't enough. After 6 big oil jumps since 1990, food was pricier a year later only half the time. Oil fell about a quarter in November, and wheat and maize got cheaper. But El Niño could still add a second push.",
+      "why": "Oil alone isn't enough. After 6 big oil jumps since 1990, food was pricier a year later only half the time. Oil fell about a quarter in November, and world food prices dipped for a second month. But El Niño could still add a second push.",
       "horizon": "Next 3 to 12 months",
       "steps": [
         {
@@ -206,7 +206,7 @@
       "id": "oilcure",
       "title": "High oil prices fix themselves",
       "likelihood": "likely",
-      "why": "This step has now happened. Brent crude averaged $95 a barrel in November, about 24% below October's $125. Oil from the Gulf is flowing back. Next to watch: whether food gets cheaper too. Attacks on tankers near Iran are rising again, so oil could still bounce.",
+      "why": "This step has now happened. Brent crude averaged $95 a barrel in November, about 24% below October's $125. Food has started to follow: world food prices fell in October and November, but only a little so far. Tanker attacks near Hormuz are spreading, so oil could still bounce.",
       "horizon": "Next 6 to 18 months",
       "steps": [
         {
@@ -330,7 +330,7 @@
       "id": "fertilizer",
       "title": "Cheap fertilizer means bigger harvests",
       "likelihood": "likely",
-      "why": "Raised from possible: wheat is already 15% cheaper than 3 months ago. Argentina expects its second-biggest wheat crop ever, helped by cheaper fertilizer. Australia's south also has good yields. After 7 big fertilizer price crashes since 1975, maize was cheaper a year later 5 times.",
+      "why": "Raised from possible: wheat is already 15% cheaper than 3 months ago. Argentina expects its second-biggest wheat crop ever, helped by cheaper fertilizer. Australia's south also has good yields. After 7 big fertilizer price crashes since 1975, maize was cheaper a year later 5 times. One risk: Qatar's gas, which urea is made from, is still stuck behind Hormuz.",
       "horizon": "2027 harvests",
       "steps": [
         {
