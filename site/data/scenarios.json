@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-11",
   "by": "Claude",
   "note": "If-this-then-that chains that have happened before. Steps with a 'check' light up from the data; steps without one are news to watch for. Likelihoods are best guesses from the history given.",
   "scenarios": [
@@ -7,7 +7,7 @@
       "id": "elnino",
       "title": "El Niño dries out Asia's harvests",
       "likelihood": "likely",
-      "why": "El Niño is one of the strongest on record, and its harm to crops comes later. India's cotton crop is its smallest in 20 years after very weak rains. Sugar fell in November as Brazil sold more, but it still costs 24% more than a year ago. Palm oil is piled up in storage for now, so its rise, if it comes, is more likely in 2027.",
+      "why": "El Niño is one of the strongest on record, and its harm to crops comes later. Australia's weather bureau expects it to peak in December or January. India's cotton crop is its smallest in 20 years after very weak rains. Sugar still costs 24% more than a year ago. Malaysia's palm oil in storage hit a record in November, so a jump in cooking oil, if it comes, is more likely in 2027.",
       "horizon": "Now to late 2027",
       "steps": [
         {
@@ -206,7 +206,7 @@
       "id": "oilcure",
       "title": "High oil prices fix themselves",
       "likelihood": "likely",
-      "why": "This step has now happened. Brent crude averaged $95 a barrel in November, about 24% below October's $125. Food has started to follow: world food prices fell in October and November, but only a little so far. Tanker attacks near Hormuz are spreading, so oil could still bounce.",
+      "why": "This step has now happened. Brent crude averaged $95 a barrel in November, about 24% below October's $125. On 11 December it fell to its lowest since August, as hopes grew that the Iran war could end. Food has started to follow, but only a little so far. Mines and attacks near Hormuz could still make oil bounce.",
       "horizon": "Next 6 to 18 months",
       "steps": [
         {

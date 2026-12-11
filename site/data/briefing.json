@@ -1,295 +1,286 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-11",
   "by": "Claude",
-  "headline": "World food prices dipped again in November, led by cheaper sugar, but tanker attacks off the UAE are spreading.",
-  "summary": "World food prices fell a little in November, for the second month in a row. Sugar led the drop. But attacks on tankers have spread to the ports off the UAE, and oil rose on Monday. In the US, jobs fell in November. Yet the Fed (the US central bank) is still expected to raise rates this week.",
-  "lookback": "Tanker attacks did keep rising, as the last read warned. Up to six tankers may have been hit off the UAE in two days, and Brent crude rose a little on Monday. The US jobs report on Friday was a surprise: the US lost jobs in November. A Fed rate rise is still expected on 9 December. Gold hit a two-week high on Friday, then dipped. The FAO food numbers we couldn't reach are now in our data: food prices fell a little, to 132 points. We found no news on the US-China trade truce.",
+  "headline": "Oil fell to its lowest since August after a US vote against the Iran war and a change of leader in Israel.",
+  "summary": "Oil prices fell hard on Friday. Traders think the Iran war is a bit more likely to end. But Iran says mines hit two tankers near Hormuz, so the danger to shipping is not over. The Fed (the US central bank) raised rates, which pushed gold and silver down. The US also says it will extend its trade truce with China.",
+  "lookback": "The Fed did raise rates on 9 December, as expected, and it signaled more rises in 2027. US consumer prices were up 3.7% from a year before in November. Tanker attacks did not stop: Iran's Guards say mines hit two tankers. But oil fell anyway, so our warning that attacks could lift oil was wrong this week. Gold did not hold its high; it had a losing week. The US-China truce, due to end 10 January, will be extended, says President Trump. We found no news yet on the India-Canada trade deal.",
   "summary_facts": [],
   "lookback_facts": [
     {
-      "s": "fao_food",
-      "m": "last",
-      "v": 132,
+      "s": "cpi",
+      "m": "yoy",
+      "v": 3.7,
       "month": "2026-11"
     }
   ],
   "items": [
     {
-      "tag": "Food",
-      "title": "World food prices dip again, led by cheaper sugar",
-      "text": "The FAO Food Price Index (the UN's monthly gauge of world food prices) fell to 132 points in November. That is its second monthly drop in a row. It is still 5% higher than a year ago. Sugar led the fall, down about a tenth in one month. Brazil's money, the real, got weaker, so its sugar mills sold more abroad. The real is about 10% weaker against the dollar than 3 months ago. Maize got cheaper too, as the new US harvest came in. Sugar still costs 24% more than a year ago. Cheaper sugar and grain can help grocery prices in the months ahead.",
+      "tag": "Energy",
+      "title": "Oil drops to its lowest since August on hopes the Iran war could end",
+      "text": "Brent crude (the main world oil price) fell sharply on Friday, to its lowest price since 10 August. Two things moved it. The US House of Representatives voted to end the US part in the Iran war, unless Congress approves it. And Israel has a new prime minister, Gadi Eisenkot, in place of Benjamin Netanyahu. Some experts think the new government may act more carefully toward Iran. Brent averaged $95 a barrel in November, and cheaper oil can mean cheaper gas at the pump.",
       "sources": [
         {
           "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/world/1133431",
-          "quote": "Индекс продовольственных цен ФАО в минувшем месяце составил 132 пункта, что на 1,7 пункта (на 1,3%) ниже, чем в октябре"
+          "url": "https://www.interfax.ru/business/1135004",
+          "quote": "цена Brent впервые с 10 августа опустилась ниже отметки $85 за баррель"
         },
         {
           "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/world/1133431",
-          "quote": "Индекс цен на сахар в ноябре был на 9,7% ниже, чем в октябре, после четырех месяцев непрерывного роста"
+          "url": "https://www.interfax.ru/business/1135004",
+          "quote": "Эксперты полагают, что новое израильское правительство может проводить более сдержанную политику в отношении Ирана."
         },
         {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/world/1133431",
-          "quote": "ослаблением курса бразильского реала по отношению к доллару США, на фоне которого бразильские производители сахара стали наращивать объемы продаж"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans",
+          "quote": "has passed a resolution seeking to end US military involvement in the war on Iran unless Congress authorises the use of force"
         },
         {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/world/1133431",
-          "quote": "мировые цены на кукурузу резко снизились под влиянием поступления на рынок нового урожая"
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-amid-iran-war-developments-netanyahus-departure/article71802712.ece",
+          "quote": "In another development, former chief of Israeli army Gadi Eisenkot became the Prime Minister of Israel. He replaces Benjamin Netanyahu."
         }
       ],
       "facts": [
         {
-          "s": "fao_food",
+          "s": "brent",
           "m": "last",
-          "v": 132,
+          "v": 95,
           "month": "2026-11"
-        },
-        {
-          "s": "fao_food",
-          "m": "yoy",
-          "v": 5
-        },
-        {
-          "s": "brl",
-          "m": "ch3",
-          "v": 10
-        },
-        {
-          "s": "fao_sugar",
-          "m": "yoy",
-          "v": 24
         }
       ]
     },
     {
       "tag": "Trade",
-      "title": "Tanker attacks spread to the UAE coast, and Qatar's gas stays stuck",
-      "text": "Up to six tankers may have been hit off the east coast of the UAE in about two days, a shipping security firm says. These ports sit just outside the Strait of Hormuz, the narrow sea lane out of the Gulf. Brent crude (the main world oil price) rose about 1.5% on Monday, to about $93 a barrel for February. Qatar, a big seller of LNG (natural gas cooled to a liquid for ships), will keep delaying deliveries while Hormuz shipping is disrupted. Gas is the main input for urea (the most common fertilizer). OPEC+ (the big oil countries' group) will keep its output limits unchanged from January.",
+      "title": "Mines hit tankers near Hormuz, and moving food costs more",
+      "text": "Iran's Revolutionary Guards say two tankers exploded after hitting sea mines in the Strait of Hormuz (the narrow sea lane out of the Gulf). Ship crossings there fell 86% from a year before in November, says UNCTAD (the UN's trade agency). That raises the cost of shipping food and farm supplies. A price index for DAP (a common fertilizer) is up a quarter since late February. Urea's is a bit lower. UNCTAD warns poorer countries that buy food abroad may pay more at the store.",
       "sources": [
         {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/economy/logistics/india-supertanker-among-vessels-attacked-off-uae-over-the-weekend/article71785682.ece",
-          "quote": "A total of six tanker attacks potentially occurred off the eastern coastline of the United Arab Emirates within about 48 hours"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
+          "quote": "says two “rogue” oil tankers have exploded and caught fire after hitting naval mines in the Strait of Hormuz"
         },
         {
           "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-gain-on-fresh-reports-of-attacks-on-vessels/article71785727.ece",
-          "quote": "February Brent oil futures were at $93.01, up by 1.51 per cent"
+          "url": "https://www.thehindubusinessline.com/economy/logistics/hormuz-disruption-threatens-to-raise-indias-food-import-costs-as-freight-fuel-prices-climb/article71803110.ece",
+          "quote": "with vessel transits declining 86 per cent year-on-year during the four weeks from November 3 to 30, 2026"
         },
         {
-          "name": "Kommersant (Russian)",
-          "url": "https://www.kommersant.ru/doc/9164413",
-          "quote": "будет периодически продлевать режим форс-мажора в отношении поставок сжиженного природного газа (СПГ) в зависимости от ситуации с судоходством в Ормузском проливе"
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/economy/logistics/hormuz-disruption-threatens-to-raise-indias-food-import-costs-as-freight-fuel-prices-climb/article71803110.ece",
+          "quote": "UNCTAD’s price indices for diammonium phosphate (DAP) and urea stood at 125 and 88, respectively, on December 1, against a February 27 baseline of 100."
         },
         {
-          "name": "Kommersant (Russian)",
-          "url": "https://www.kommersant.ru/doc/9164671",
-          "quote": "Страны ОПЕК+ сохранят действующие квоты на добычу нефти с января 2027 года до принятия нового решения"
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/economy/logistics/hormuz-disruption-threatens-to-raise-indias-food-import-costs-as-freight-fuel-prices-climb/article71803110.ece",
+          "quote": "higher transportation and input costs could translate into domestic food price increases, particularly in developing economies"
         }
       ],
       "facts": []
     },
     {
       "tag": "Money",
-      "title": "US jobs fall, but a Fed rate rise is still expected",
-      "text": "The US lost jobs in November, which surprised traders. They now expect two more rate rises in 2027, not three. But they still see about a 95% chance that the Fed (the US central bank) raises rates this Wednesday. Gold hit a two-week high on Friday. The US dollar has also grown stronger, for example against Indonesia's rupiah. That makes imports like soybeans cost more there, so Indonesia may pay part of the import tax on them. China's central bank bought gold for the 25th month in a row.",
+      "title": "The Fed raises rates again, and gold and silver slip",
+      "text": "The Fed (the US central bank) raised its key rate on Wednesday, to 4% to 4.25%. It hinted at more rises next year. Higher rates fight rising prices, but make loans cost more. US prices were up 3.7% from a year before in November. That is still far above the Fed's 2% goal. A strong dollar and higher rates pushed gold down for the week. Gold was about $3,650 an ounce on Friday morning, and silver about $43. In November, gold's average price was 17% below its high of the last six months.",
       "sources": [
         {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/gold/gold-falls-as-firm-dollar-shifts-focus-to-fed-meeting/article71785728.ece",
-          "quote": "Bullion hit an over two-week high on Friday after data showed the US economy unexpectedly shed jobs in November, with markets pricing short-term interest-rate futures for two further quarter-point rate hikes in 2027 after the data, not three as before the report"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high",
+          "quote": "consumer inflation remained far above the US Federal Reserve’s long-term 2 percent target"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high",
+          "quote": "the US Federal Reserve voted to raise interest rates by a quarter of a percentage to a range of 4 to 4.25 percent"
         },
         {
           "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/gold/gold-falls-as-firm-dollar-shifts-focus-to-fed-meeting/article71785728.ece",
-          "quote": "Markets are pricing in a 95 per cent chance of a 25-basis-point hike at this week's policy meeting"
-        },
-        {
-          "name": "Kontan (Indonesian)",
-          "url": "https://industri.kontan.co.id/news/harga-kedelai-mencekik-kemenperin-kaji-bea-masuk-impor-ditanggung-pemerintah",
-          "quote": "menyiapkan opsi relaksasi bea masuk impor bahan baku kedelai di tengah tekanan kenaikan harga yang dipengaruhi penguatan dolar Amerika Serikat (AS) terhadap rupiah"
-        },
-        {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1133798",
-          "quote": "НБК покупал золото 25-й месяц подряд"
-        }
-      ],
-      "facts": []
-    },
-    {
-      "tag": "Weather",
-      "title": "El Niño's dry spell cuts India's cotton crop",
-      "text": "India's cotton crop is set to be its smallest since 2005/06, a government panel says. India had its least rain in more than a decade, and El Niño (the Pacific running warm) is blamed. So India expects to buy a record amount of cotton abroad. That can push up world cotton prices, and later the cost of clothes. In the three months to November, the key part of the Pacific ran 2.7°C warmer than usual. Australia's weather bureau calls it one of the strongest El Niños on record. Most models expect it to peak in December or January.",
-      "sources": [
-        {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-cotton-imports-set-to-hit-record-as-el-nino-slashes-output/article71785916.ece",
-          "quote": "India's cotton imports are headed for a record as El Niño-induced drought pushes domestic output to a two-decade low"
+          "url": "https://www.thehindubusinessline.com/markets/gold/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook/article71802795.ece",
+          "quote": "The Fed raised rates by a quarter of a percentage point on Wednesday and signalled further increases next year"
         },
         {
           "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-cotton-imports-set-to-hit-record-as-el-nino-slashes-output/article71785916.ece",
-          "quote": "Production is likely to fall 11.2 per cent to 24.87 million bales, its lowest since 2005/06, as the lowest rainfall in more than a decade curbed yields"
-        },
-        {
-          "name": "Bureau of Meteorology",
-          "url": "https://www.bom.gov.au/climate/enso/",
-          "quote": "this event is tracking as one of the strongest El Niño events on record"
-        },
-        {
-          "name": "Bureau of Meteorology",
-          "url": "https://www.bom.gov.au/climate/enso/",
-          "quote": "Most models, including the bureau's, forecast the warming in the tropical Pacific to peak in December or January"
+          "url": "https://www.thehindubusinessline.com/markets/gold/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook/article71802795.ece",
+          "quote": "Gold prices fell for a second straight session on Friday and were headed for a weekly loss, pressured by a stronger dollar and expectations of further US Federal Reserve tightening."
         }
       ],
       "facts": [
         {
-          "s": "oni",
-          "m": "last",
-          "v": 2.7
+          "s": "cpi",
+          "m": "yoy",
+          "v": 3.7,
+          "month": "2026-11"
+        },
+        {
+          "s": "gold",
+          "m": "fromPeak",
+          "v": -17
         }
       ]
     },
     {
       "tag": "Food",
-      "title": "Iran is now the top buyer of Russian grain",
-      "text": "Iran is now the biggest buyer of Russian grain this season, which began in July, Russia's grain group says. Its Russian grain buying is up 12% this year. Iran expects to buy about 12.8 million tonnes of grain abroad this season, mostly maize. An earlier count still had Egypt first, though its purchases fell by more than half. So the ranking depends on whose numbers you use. Wheat averaged $281 a tonne in November, 14% more than a year ago.",
+      "title": "More wheat in the world, and Russia keeps its sales tax at zero",
+      "text": "The US farm department (USDA) raised its guess for the world wheat crop this month, to about 829 million tonnes. It now expects Russia to sell less wheat abroad, about 38 million tonnes. Russia keeps its tax on wheat sales abroad at zero until the end of December. A deputy prime minister said it could stay at zero in early 2027. Wheat averaged $281 a tonne in November, 15% less than three months before. That can help bread prices later.",
       "sources": [
         {
           "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1133852",
-          "quote": "Иран занял первую строчку в рейтинге крупнейших покупателей российского зерна"
+          "url": "https://www.interfax.ru/business/1134833",
+          "quote": "Прогноз мирового сбора пшеницы повышен до 829,16 млн тонн с 827,51 млн тонн месяцем ранее"
         },
         {
           "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1133852",
-          "quote": "поставки на иранский рынок увеличились на 12%"
+          "url": "https://www.interfax.ru/business/1134833",
+          "quote": "новая оценка экспорта составляет 38 млн тонн против 39 млн тонн месяцем ранее"
         },
         {
           "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1133852",
-          "quote": "импорт страны оценивается в 12,8 млн тонн, в том числе 8,5 млн тонн кукурузы"
+          "url": "https://www.interfax.ru/business/1133925",
+          "quote": "Со 2 сентября этого года экспортные пошлины были обнулены на срок по 31 декабря 2026 года."
         },
         {
-          "name": "Kommersant (Russian)",
-          "url": "https://www.kommersant.ru/doc/9148216",
-          "quote": "Лидирует Египет, но поставки туда упали в 2,2 раза"
+          "name": "Interfax (Russian)",
+          "url": "https://www.interfax.ru/business/1133925",
+          "quote": "Как заявил накануне журналистам вице-премьер Дмитрий Патрушев, на этом уровне они могут сохраниться и в начале 2027 года."
         }
       ],
       "facts": [
         {
           "s": "wheat",
           "m": "last",
-          "v": 281
+          "v": 281,
+          "month": "2026-11"
         },
         {
           "s": "wheat",
-          "m": "yoy",
-          "v": 14
+          "m": "ch3",
+          "v": -15
         }
       ]
+    },
+    {
+      "tag": "Trade",
+      "title": "The US says it will extend its trade truce with China",
+      "text": "President Trump says the US will extend its trade truce with China. The truce was due to end on 10 January. It keeps a deal on tariffs (taxes on goods from abroad) in place. Trump says China will buy a lot more US soybeans. He did not say how long the extension will last. He is set to meet China's leader, Xi Jinping, at the G20 summit (a meeting of big economies) in Miami on Monday. More Chinese buying could help US farmers.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
+          "quote": "We’ll extend it, yeah, we’ll do better. They’re going to buy a lot more soybeans and other things"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
+          "quote": "The United States will extend a key trade agreement with China that was set to expire January 10, leaving in place an understanding over tariffs"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
+          "quote": "Trump did not give any details on how long the truce will be extended for."
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
+          "quote": "comes before a planned meeting with Chinese President Xi Jinping at the Group of 20 summit scheduled for Monday in Miami, Florida"
+        }
+      ],
+      "facts": []
     }
   ],
   "checked": [
     {
       "topic": "oil",
       "status": "covered",
-      "note": "Brent for February up about 1.5% on Monday after more tanker attacks; Houthis hit a Saudi power plant.",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-gain-on-fresh-reports-of-attacks-on-vessels/article71785727.ece"
+      "note": "Brent fell to its lowest since 10 August on Friday after the US House Iran vote and Israel's new PM. IEA sees a smaller 2027 surplus.",
+      "url": "https://www.interfax.ru/business/1135004"
     },
     {
       "topic": "gas-fertilizer",
       "status": "covered",
-      "note": "Qatar will keep extending force majeure on LNG while Hormuz shipping is disrupted. No big urea news.",
-      "url": "https://www.kommersant.ru/doc/9164413"
+      "note": "UNCTAD: DAP fertilizer price index up a quarter since February, urea's down. Hormuz shipping still down sharply.",
+      "url": "https://www.thehindubusinessline.com/economy/logistics/hormuz-disruption-threatens-to-raise-indias-food-import-costs-as-freight-fuel-prices-climb/article71803110.ece"
     },
     {
       "topic": "enso",
-      "status": "covered",
-      "note": "BoM: one of the strongest El Niños on record, likely peaking in December or January. NOAA blocked.",
+      "status": "quiet",
+      "note": "BoM: strong to very strong El Niño, weekly index just below its early-November peak; models see a peak in December or January.",
       "url": "https://www.bom.gov.au/climate/enso/"
     },
     {
       "topic": "southeast-asia",
       "status": "quiet",
-      "note": "Malaysian palm oil jumped on 2 Dec on a weak ringgit and pricier crude. Indonesia's new export fee is due in December.",
-      "url": "https://internasional.kontan.co.id/news/harga-cpo-malaysia-melonjak-309-ringgit-melemah-dan-minyak-dunia-menguat"
+      "note": "MPOB: Malaysia's palm oil stocks hit a record 3.7 Mt in November as sales abroad fell. No new Indonesia export rule found.",
+      "url": "https://internasional.kontan.co.id/news/stok-minyak-sawit-malaysia-november-kembali-catatkan-rekor-saat-ekspor-melemah"
     },
     {
       "topic": "south-asia",
-      "status": "covered",
-      "note": "India's cotton crop at a two-decade low after El Niño drought; record imports expected. No rice export tax decision found.",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-cotton-imports-set-to-hit-record-as-el-nino-slashes-output/article71785916.ece"
+      "status": "quiet",
+      "note": "India expects more sugar than industry forecast but still below use; imports continue. No rice export tax decision found.",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/india-expects-higher-sugar-output-than-industry-forecast/article71798242.ece"
     },
     {
       "topic": "black-sea",
       "status": "covered",
-      "note": "Iran is now the top buyer of Russian grain this season. No new Russian wheat tax or ban found.",
-      "url": "https://www.interfax.ru/business/1133852"
+      "note": "Russia's wheat export duty stays zero to 31 Dec and may stay zero in early 2027; USDA cut Russia's wheat exports to 38 Mt.",
+      "url": "https://www.interfax.ru/business/1133925"
     },
     {
       "topic": "americas",
       "status": "quiet",
-      "note": "Argentina: wheat yields about 20% above average; early maize very good but water reserves tight. No big US or Brazil news.",
+      "note": "BCR: Argentina's core region heads for its third-best wheat crop, near 7 Mt; rain may top up dry soils. No big US or Brazil crop news.",
       "url": "https://www.bcr.com.ar/es/mercados/gea/seguimiento-de-cultivos/informe-semanal-zona-nucleo"
     },
     {
       "topic": "australia",
       "status": "quiet",
-      "note": "Crop Monitor (December): harvest going on, yields above average in the south, below in Queensland. ABARES site blocked.",
+      "note": "Crop Monitor: harvest going on, above-average yields in the south, below in Queensland. ABARES site blocked.",
       "url": "https://www.cropmonitor.org/global-crop-monitor-202612"
     },
     {
       "topic": "china",
       "status": "covered",
-      "note": "China's central bank bought gold for a 25th month. Politburo vows to keep economic support in 2027. November soy data not out.",
-      "url": "https://www.interfax.ru/business/1133798"
+      "note": "Trump says the US-China trade truce will be extended; Trump-Xi meeting at the G20 on Monday. China's oil imports hit a 9-month high.",
+      "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
     },
     {
       "topic": "importers",
       "status": "covered",
-      "note": "Iran's grain imports this season put at 12.8 million tonnes; Russian sales there up 12%.",
-      "url": "https://www.interfax.ru/business/1133852"
+      "note": "UNCTAD warns higher freight and input costs could raise food prices in developing countries that import food.",
+      "url": "https://www.thehindubusinessline.com/economy/logistics/hormuz-disruption-threatens-to-raise-indias-food-import-costs-as-freight-fuel-prices-climb/article71803110.ece"
     },
     {
       "topic": "shipping",
       "status": "covered",
-      "note": "Up to six tanker attacks off the UAE's east coast in 48 hours. Maersk restarts an India-Saudi Red Sea service.",
-      "url": "https://www.thehindubusinessline.com/economy/logistics/india-supertanker-among-vessels-attacked-off-uae-over-the-weekend/article71785682.ece"
+      "note": "IRGC says mines hit two tankers in Hormuz; transits down 86% year on year in November; grain freight index up since February.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"
     },
     {
       "topic": "reports",
       "status": "covered",
-      "note": "FAO Food Price Index for November: down 1.3% from October, sugar down 9.7%. fao.org blocked; read via Interfax.",
-      "url": "https://www.interfax.ru/world/1133431"
+      "note": "USDA December WASDE: world wheat crop raised to about 829 Mt, Russia's wheat exports cut to 38 Mt. USDA site blocked; read via Interfax.",
+      "url": "https://www.interfax.ru/business/1134833"
     },
     {
       "topic": "metals",
       "status": "covered",
-      "note": "Gold hit a two-week high Friday after weak US jobs, then dipped Monday; silver near $46. No copper news found.",
-      "url": "https://www.thehindubusinessline.com/markets/gold/gold-falls-as-firm-dollar-shifts-focus-to-fed-meeting/article71785728.ece"
+      "note": "Gold headed for a weekly loss of about 4% on a firm dollar and Fed outlook; silver near $43. No copper news found.",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook/article71802795.ece"
     },
     {
       "topic": "money",
       "status": "covered",
-      "note": "US lost jobs in November; markets still see a 95% chance of a Fed hike on 9 Dec. Dollar near its year high.",
-      "url": "https://www.thehindubusinessline.com/markets/gold/gold-falls-as-firm-dollar-shifts-focus-to-fed-meeting/article71785728.ece"
+      "note": "Fed raised rates to 4-4.25% and signaled more in 2027. US CPI 3.7% in November. Bank of Japan may raise rates 17-18 Dec.",
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high"
     },
     {
       "topic": "politics",
-      "status": "quiet",
-      "note": "EU says it has offered no easing of Russia sanctions before peace talks have an agenda. India and Canada aim for a trade deal.",
-      "url": "https://www.interfax.ru/business/1133907"
+      "status": "covered",
+      "note": "US House passed a war powers resolution on Iran, 213-208. Eisenkot replaced Netanyahu as Israel's PM. US to extend China truce.",
+      "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
     }
   ],
   "watch": [
-    "The Fed (the US central bank) decides on rates, Wed 9 Dec",
-    "US consumer prices for November (the main inflation number), Thu 10 Dec",
-    "India and Canada aim to finish a trade deal, 11-12 Dec",
-    "The end of the US-China trade truce, 10 Jan"
+    "Trump and Xi Jinping meet at the G20 summit in Miami, Mon 14 Dec",
+    "The Bank of Japan (Japan's central bank) decides on rates, 17-18 Dec",
+    "China's November imports by supplier country, Sun 20 Dec"
   ]
 }
