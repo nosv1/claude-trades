@@ -1,286 +1,289 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "by": "Claude",
-  "headline": "Oil fell to its lowest since August after a US vote against the Iran war and a change of leader in Israel.",
-  "summary": "Oil prices fell hard on Friday. Traders think the Iran war is a bit more likely to end. But Iran says mines hit two tankers near Hormuz, so the danger to shipping is not over. The Fed (the US central bank) raised rates, which pushed gold and silver down. The US also says it will extend its trade truce with China.",
-  "lookback": "The Fed did raise rates on 9 December, as expected, and it signaled more rises in 2027. US consumer prices were up 3.7% from a year before in November. Tanker attacks did not stop: Iran's Guards say mines hit two tankers. But oil fell anyway, so our warning that attacks could lift oil was wrong this week. Gold did not hold its high; it had a losing week. The US-China truce, due to end 10 January, will be extended, says President Trump. We found no news yet on the India-Canada trade deal.",
+  "headline": "Oil rose again on Monday after attacks on Saudi Arabia, as world leaders met for the G20 in Miami.",
+  "summary": "Oil bounced back on Monday. Reports say Saudi oil sites were attacked over the weekend, and Iran claims more mine hits near Hormuz. India planted much less wheat after a weak monsoon. It also opened its doors to raw sugar from abroad. Gold and silver kept sliding on fears of more rate rises. At the G20 in Miami, the US and China are expected to extend their trade truce.",
+  "lookback": "Oil did not stay down. Brent fell hard on Friday, then rose a little on Monday after weekend attacks on Saudi Arabia. Iran's Guards now claim more ships hit mines near Hormuz, but the US denies it. Gold and silver kept losing ground after the Fed's rate rise. The US-China truce is not extended yet; Trump and Xi meet at the G20 this week. We found no change to Russia's zero wheat sales tax. The Bank of Japan decision and China's November trade details are still ahead.",
   "summary_facts": [],
-  "lookback_facts": [
-    {
-      "s": "cpi",
-      "m": "yoy",
-      "v": 3.7,
-      "month": "2026-11"
-    }
-  ],
+  "lookback_facts": [],
   "items": [
     {
       "tag": "Energy",
-      "title": "Oil drops to its lowest since August on hopes the Iran war could end",
-      "text": "Brent crude (the main world oil price) fell sharply on Friday, to its lowest price since 10 August. Two things moved it. The US House of Representatives voted to end the US part in the Iran war, unless Congress approves it. And Israel has a new prime minister, Gadi Eisenkot, in place of Benjamin Netanyahu. Some experts think the new government may act more carefully toward Iran. Brent averaged $95 a barrel in November, and cheaper oil can mean cheaper gas at the pump.",
+      "title": "Oil bounces back after attacks on Saudi Arabia and new Hormuz claims",
+      "text": "Brent crude (the main world oil price) rose about 1% on Monday morning, to near $86 a barrel. It had fallen hard last week on hopes the Iran war could end. Reports say the Houthis (an armed group in Yemen) hit targets in Saudi Arabia on Saturday. They included Jeddah's port and an oil pumping station. Iran's Revolutionary Guards also claim five more ships hit sea mines near Hormuz. The US military denies that. Brent averaged $95 in November, so oil is still cheaper than last month.",
       "sources": [
         {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1135004",
-          "quote": "цена Brent впервые с 10 августа опустилась ниже отметки $85 за баррель"
-        },
-        {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1135004",
-          "quote": "Эксперты полагают, что новое израильское правительство может проводить более сдержанную политику в отношении Ирана."
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans",
-          "quote": "has passed a resolution seeking to end US military involvement in the war on Iran unless Congress authorises the use of force"
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-prices-rise-as-reports-of-attacks-on-saudi-energy-targets-emerge/article71812764.ece",
+          "quote": "February Brent oil futures were at $85.68, up by 1.07 per cent"
         },
         {
           "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-amid-iran-war-developments-netanyahus-departure/article71802712.ece",
-          "quote": "In another development, former chief of Israeli army Gadi Eisenkot became the Prime Minister of Israel. He replaces Benjamin Netanyahu."
+          "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-prices-rise-as-reports-of-attacks-on-saudi-energy-targets-emerge/article71812764.ece",
+          "quote": "These targets included Jeddah’s port and a pumping station on Saudi’s East-West oil."
+        },
+        {
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-prices-rise-as-reports-of-attacks-on-saudi-energy-targets-emerge/article71812764.ece",
+          "quote": "Islamic Revolutionary Guard Corps (IRGC) of Iran claimed that five commercial vessels struck naval mines while transiting international shipping lanes in the Strait of Hormuz."
+        },
+        {
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-prices-rise-as-reports-of-attacks-on-saudi-energy-targets-emerge/article71812764.ece",
+          "quote": "However, US Central Command denied this."
         }
       ],
       "facts": [
         {
           "s": "brent",
           "m": "last",
-          "v": 95,
-          "month": "2026-11"
+          "v": 95
         }
       ]
     },
     {
-      "tag": "Trade",
-      "title": "Mines hit tankers near Hormuz, and moving food costs more",
-      "text": "Iran's Revolutionary Guards say two tankers exploded after hitting sea mines in the Strait of Hormuz (the narrow sea lane out of the Gulf). Ship crossings there fell 86% from a year before in November, says UNCTAD (the UN's trade agency). That raises the cost of shipping food and farm supplies. A price index for DAP (a common fertilizer) is up a quarter since late February. Urea's is a bit lower. UNCTAD warns poorer countries that buy food abroad may pay more at the store.",
+      "tag": "Energy",
+      "title": "OPEC pumps a bit more oil, but Qatar will ship India less gas",
+      "text": "OPEC (the big oil countries' group) and its partners pumped about 171,000 more barrels a day in November than in October. OPEC also cut its guess for how fast the world's oil use grows this year. Gas news is less calm. QatarEnergy told its biggest Indian buyer, Petronet, it will ship a third less LNG (gas cooled into a liquid) next year. Gas is what urea (the most common fertilizer) is made from. Urea averaged $414 a tonne in November, 46% below its high of the last six months. Less gas could make fertilizer and power cost more in India.",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
-          "quote": "says two “rogue” oil tankers have exploded and caught fire after hitting naval mines in the Strait of Hormuz"
+          "name": "Interfax (Russian)",
+          "url": "https://www.interfax.ru/business/1135523",
+          "quote": "в ноябре нарастили добычу нефти к октябрю на 171 тысячу баррелей в сутки"
         },
         {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/economy/logistics/hormuz-disruption-threatens-to-raise-indias-food-import-costs-as-freight-fuel-prices-climb/article71803110.ece",
-          "quote": "with vessel transits declining 86 per cent year-on-year during the four weeks from November 3 to 30, 2026"
+          "name": "Interfax (Russian)",
+          "url": "https://www.interfax.ru/business/1135527",
+          "quote": "Таким образом, оценка была ухудшена на 60 тысяч б/с."
         },
         {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/economy/logistics/hormuz-disruption-threatens-to-raise-indias-food-import-costs-as-freight-fuel-prices-climb/article71803110.ece",
-          "quote": "UNCTAD’s price indices for diammonium phosphate (DAP) and urea stood at 125 and 88, respectively, on December 1, against a February 27 baseline of 100."
-        },
-        {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/economy/logistics/hormuz-disruption-threatens-to-raise-indias-food-import-costs-as-freight-fuel-prices-climb/article71803110.ece",
-          "quote": "higher transportation and input costs could translate into domestic food price increases, particularly in developing economies"
-        }
-      ],
-      "facts": []
-    },
-    {
-      "tag": "Money",
-      "title": "The Fed raises rates again, and gold and silver slip",
-      "text": "The Fed (the US central bank) raised its key rate on Wednesday, to 4% to 4.25%. It hinted at more rises next year. Higher rates fight rising prices, but make loans cost more. US prices were up 3.7% from a year before in November. That is still far above the Fed's 2% goal. A strong dollar and higher rates pushed gold down for the week. Gold was about $3,650 an ounce on Friday morning, and silver about $43. In November, gold's average price was 17% below its high of the last six months.",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high",
-          "quote": "consumer inflation remained far above the US Federal Reserve’s long-term 2 percent target"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high",
-          "quote": "the US Federal Reserve voted to raise interest rates by a quarter of a percentage to a range of 4 to 4.25 percent"
-        },
-        {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/gold/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook/article71802795.ece",
-          "quote": "The Fed raised rates by a quarter of a percentage point on Wednesday and signalled further increases next year"
-        },
-        {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/gold/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook/article71802795.ece",
-          "quote": "Gold prices fell for a second straight session on Friday and were headed for a weekly loss, pressured by a stronger dollar and expectations of further US Federal Reserve tightening."
+          "name": "Interfax (Russian)",
+          "url": "https://www.interfax.ru/business/1135535",
+          "quote": "о намерении сократить поставки сжиженного природного газа (СПГ) в рамках долгосрочного контракта на треть в следующем году"
         }
       ],
       "facts": [
         {
-          "s": "cpi",
-          "m": "yoy",
-          "v": 3.7,
-          "month": "2026-11"
+          "s": "urea",
+          "m": "last",
+          "v": 414
         },
         {
-          "s": "gold",
+          "s": "urea",
           "m": "fromPeak",
-          "v": -17
+          "v": -46
         }
       ]
     },
     {
       "tag": "Food",
-      "title": "More wheat in the world, and Russia keeps its sales tax at zero",
-      "text": "The US farm department (USDA) raised its guess for the world wheat crop this month, to about 829 million tonnes. It now expects Russia to sell less wheat abroad, about 38 million tonnes. Russia keeps its tax on wheat sales abroad at zero until the end of December. A deputy prime minister said it could stay at zero in early 2027. Wheat averaged $281 a tonne in November, 15% less than three months before. That can help bread prices later.",
+      "title": "India plants less wheat after weak rains, and lets in raw sugar",
+      "text": "India has planted about 11% less wheat than a year ago, as of 11 December. A weak monsoon (the summer rainy season) left soils dry. Experts say that, plus El Niño (the Pacific running warm), could shrink the crop. India grows the world's second-most wheat. India is also short of sugar. On Saturday it said mills can bring in raw sugar from abroad without tax, using permits. A trader expects a rush of orders that could push world sugar prices up. FAO's sugar index was already 24% higher in November than a year before.",
       "sources": [
         {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1134833",
-          "quote": "Прогноз мирового сбора пшеницы повышен до 829,16 млн тонн с 827,51 млн тонн месяцем ранее"
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/economy/agri-business/wheat-sowing-lags-11-as-weak-monsoon-dries-soils-farmers-shift-to-oilseeds/article71812895.ece",
+          "quote": "The country's wheat sowing was down 11.25 per cent from a year earlier at 24.93 million hectares as of December 11"
         },
         {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1134833",
-          "quote": "новая оценка экспорта составляет 38 млн тонн против 39 млн тонн месяцем ранее"
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/economy/agri-business/wheat-sowing-lags-11-as-weak-monsoon-dries-soils-farmers-shift-to-oilseeds/article71812895.ece",
+          "quote": "Lower sowing, combined with the risk of reduced yields from an El Nino weather pattern, could cut output in the world's second-largest wheat producer, experts said."
         },
         {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1133925",
-          "quote": "Со 2 сентября этого года экспортные пошлины были обнулены на срок по 31 декабря 2026 года."
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/economy/agri-business/india-opens-raw-sugar-import-to-regulate-through-permits/article71810317.ece",
+          "quote": "India has announced free duty-free import of ‘raw’ sugar from quota system to regulate through permits until July"
         },
         {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1133925",
-          "quote": "Как заявил накануне журналистам вице-премьер Дмитрий Патрушев, на этом уровне они могут сохраниться и в начале 2027 года."
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/economy/agri-business/india-opens-raw-sugar-import-to-regulate-through-permits/article71810317.ece",
+          "quote": "there may be a flood of enquiries next week from Indian refiners potentially increasing global prices"
         }
       ],
       "facts": [
         {
-          "s": "wheat",
-          "m": "last",
-          "v": 281,
-          "month": "2026-11"
+          "s": "fao_sugar",
+          "m": "yoy",
+          "v": 24
+        }
+      ]
+    },
+    {
+      "tag": "Metals",
+      "title": "Silver leads gold lower as more rate rises loom",
+      "text": "Gold and silver kept falling on Monday. Traders expect more rate rises from the Fed (the US central bank), and the dollar is strong. Silver lost about 5% last week in India, more than twice gold's drop. Gold traded near $3,730 an ounce and silver near $43.50. Silver averaged $47.40 in November, 28% less than three months before. Europe's, Britain's and Japan's central banks all decide on rates this week. In copper, Nornickel (a big Russian miner) now expects more refined copper than buyers need this year.",
+      "sources": [
+        {
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/markets/gold/silver-leads-bullion-slide-as-fed-outlook-weighs/article71813158.ece",
+          "quote": "Silver was hit harder last week, losing about 5.4 per cent on MCX against gold’s decline of roughly 2 per cent"
         },
         {
-          "s": "wheat",
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/markets/gold/silver-leads-bullion-slide-as-fed-outlook-weighs/article71813158.ece",
+          "quote": "COMEX gold traded near $3,730 an ounce and silver around $43.50."
+        },
+        {
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/markets/gold/silver-leads-bullion-slide-as-fed-outlook-weighs/article71813158.ece",
+          "quote": "Policy decisions from the European Central Bank, Bank of England and Bank of Japan are also due this week."
+        },
+        {
+          "name": "Interfax (Russian)",
+          "url": "https://www.interfax.ru/business/1135483",
+          "quote": "ожидает в 2026 году профицит на рынке рафинированной меди в размере 0,7 млн тонн"
+        }
+      ],
+      "facts": [
+        {
+          "s": "silver",
+          "m": "last",
+          "v": 47.4
+        },
+        {
+          "s": "silver",
           "m": "ch3",
-          "v": -15
+          "v": -28
         }
       ]
     },
     {
       "tag": "Trade",
-      "title": "The US says it will extend its trade truce with China",
-      "text": "President Trump says the US will extend its trade truce with China. The truce was due to end on 10 January. It keeps a deal on tariffs (taxes on goods from abroad) in place. Trump says China will buy a lot more US soybeans. He did not say how long the extension will last. He is set to meet China's leader, Xi Jinping, at the G20 summit (a meeting of big economies) in Miami on Monday. More Chinese buying could help US farmers.",
+      "title": "Trump and Xi meet at the G20 as their trade truce nears its end",
+      "text": "Leaders of the G20 (a group of big economies) meet in Miami this week. President Trump and China's leader, Xi Jinping, are widely expected to extend their trade truce. It ends on 10 January. Trump says China will buy more US soybeans. China has not commented. Brazil's President Lula will also meet Xi. China bought just under a third of what Brazil sold abroad in the first half of 2026. Soybeans averaged $508 a tonne in November, 14% more than a year before. More Chinese buying could help US farmers.",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
-          "quote": "We’ll extend it, yeah, we’ll do better. They’re going to buy a lot more soybeans and other things"
+          "url": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20",
+          "quote": "are widely expected to extend their trade truce struck in South Korea in late 2025, which is currently set to expire on January 10"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
-          "quote": "The United States will extend a key trade agreement with China that was set to expire January 10, leaving in place an understanding over tariffs"
+          "url": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20",
+          "quote": "Trump said Beijing, which has not commented on the potential extension, would agree to buy more US soya beans"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
-          "quote": "Trump did not give any details on how long the truce will be extended for."
+          "url": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20",
+          "quote": "has arrived at the G20 summit in Miami, Florida, with a meeting set with China’s Xi Jinping"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china",
-          "quote": "comes before a planned meeting with Chinese President Xi Jinping at the Group of 20 summit scheduled for Monday in Miami, Florida"
+          "url": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20",
+          "quote": "China took just less than a third of Brazil’s exports in the first half of 2026"
         }
       ],
-      "facts": []
+      "facts": [
+        {
+          "s": "soybeans",
+          "m": "last",
+          "v": 508
+        },
+        {
+          "s": "soybeans",
+          "m": "yoy",
+          "v": 14
+        }
+      ]
     }
   ],
   "checked": [
     {
       "topic": "oil",
       "status": "covered",
-      "note": "Brent fell to its lowest since 10 August on Friday after the US House Iran vote and Israel's new PM. IEA sees a smaller 2027 surplus.",
-      "url": "https://www.interfax.ru/business/1135004"
+      "note": "Brent up about 1% Monday after Houthi attacks on Saudi targets; IRGC claims five ships hit mines, US denies.",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-prices-rise-as-reports-of-attacks-on-saudi-energy-targets-emerge/article71812764.ece"
     },
     {
       "topic": "gas-fertilizer",
       "status": "covered",
-      "note": "UNCTAD: DAP fertilizer price index up a quarter since February, urea's down. Hormuz shipping still down sharply.",
-      "url": "https://www.thehindubusinessline.com/economy/logistics/hormuz-disruption-threatens-to-raise-indias-food-import-costs-as-freight-fuel-prices-climb/article71803110.ece"
+      "note": "QatarEnergy to cut LNG to India's Petronet by a third in 2027, citing the war and Hormuz blockade.",
+      "url": "https://www.interfax.ru/business/1135535"
     },
     {
       "topic": "enso",
-      "status": "quiet",
-      "note": "BoM: strong to very strong El Niño, weekly index just below its early-November peak; models see a peak in December or January.",
-      "url": "https://www.bom.gov.au/climate/enso/"
+      "status": "covered",
+      "note": "India's wheat sowing down 11% after a weak monsoon; experts warn El Niño could cut yields.",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/wheat-sowing-lags-11-as-weak-monsoon-dries-soils-farmers-shift-to-oilseeds/article71812895.ece"
     },
     {
       "topic": "southeast-asia",
       "status": "quiet",
-      "note": "MPOB: Malaysia's palm oil stocks hit a record 3.7 Mt in November as sales abroad fell. No new Indonesia export rule found.",
-      "url": "https://internasional.kontan.co.id/news/stok-minyak-sawit-malaysia-november-kembali-catatkan-rekor-saat-ekspor-melemah"
+      "note": "Indonesia: palm oil exports to be logged through state firm DSI from 1 Jan 2027; growers say DSI is not the sole exporter.",
+      "url": "https://nasional.kontan.co.id/news/gapki-dsi-bukan-eksportir-tunggal-hanya-perantara-pencatatan-ekspor-sawit"
     },
     {
       "topic": "south-asia",
-      "status": "quiet",
-      "note": "India expects more sugar than industry forecast but still below use; imports continue. No rice export tax decision found.",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/india-expects-higher-sugar-output-than-industry-forecast/article71798242.ece"
+      "status": "covered",
+      "note": "India opens duty-free raw sugar imports by permit to July 2027. Also a draft quality rule for non-basmati rice sales abroad.",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/india-opens-raw-sugar-import-to-regulate-through-permits/article71810317.ece"
     },
     {
       "topic": "black-sea",
-      "status": "covered",
-      "note": "Russia's wheat export duty stays zero to 31 Dec and may stay zero in early 2027; USDA cut Russia's wheat exports to 38 Mt.",
-      "url": "https://www.interfax.ru/business/1133925"
+      "status": "quiet",
+      "note": "No change found to Russia's zero wheat export tax. Russia's exchange starts new grain price indexes for Baltic and Caspian ports.",
+      "url": "https://www.interfax.ru/business/1135528"
     },
     {
       "topic": "americas",
       "status": "quiet",
-      "note": "BCR: Argentina's core region heads for its third-best wheat crop, near 7 Mt; rain may top up dry soils. No big US or Brazil crop news.",
-      "url": "https://www.bcr.com.ar/es/mercados/gea/seguimiento-de-cultivos/informe-semanal-zona-nucleo"
+      "note": "BCR raised Argentina's wheat crop to 25.8 Mt on 10 Dec, on surprise yields despite frost damage. No big US or Brazil crop news.",
+      "url": "https://www.bcr.com.ar/es/mercados/gea/estimaciones-nacionales-de-produccion/estimaciones"
     },
     {
       "topic": "australia",
       "status": "quiet",
-      "note": "Crop Monitor: harvest going on, above-average yields in the south, below in Queensland. ABARES site blocked.",
+      "note": "Crop Monitor: harvest going on, above-average yields in the south, below average in Queensland. ABARES site blocked.",
       "url": "https://www.cropmonitor.org/global-crop-monitor-202612"
     },
     {
       "topic": "china",
       "status": "covered",
-      "note": "Trump says the US-China trade truce will be extended; Trump-Xi meeting at the G20 on Monday. China's oil imports hit a 9-month high.",
-      "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
+      "note": "Trump and Xi expected to extend the trade truce (ends 10 Jan) at the G20; Trump says China will buy more US soybeans.",
+      "url": "https://www.aljazeera.com/economy/2026/12/14/china-japan-and-south-korea-bring-competing-interests-to-g20"
     },
     {
       "topic": "importers",
-      "status": "covered",
-      "note": "UNCTAD warns higher freight and input costs could raise food prices in developing countries that import food.",
-      "url": "https://www.thehindubusinessline.com/economy/logistics/hormuz-disruption-threatens-to-raise-indias-food-import-costs-as-freight-fuel-prices-climb/article71803110.ece"
+      "status": "quiet",
+      "note": "No new Egypt wheat deals found on allowed sites. Latest FAO-WFP Hunger Hotspots (27 Nov) still flags Sudan, Yemen and southern Africa.",
+      "url": "https://www.wfp.org/news/el-nino-adds-new-hunger-hotspots-conflict-continues-drive-risk-famine-warn-fao-and-wfp"
     },
     {
       "topic": "shipping",
       "status": "covered",
-      "note": "IRGC says mines hit two tankers in Hormuz; transits down 86% year on year in November; grain freight index up since February.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"
+      "note": "IRGC claims five ships hit mines in Hormuz, US denies; UKMTO reports a tanker hit by a projectile off Oman.",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-prices-rise-as-reports-of-attacks-on-saudi-energy-targets-emerge/article71812764.ece"
     },
     {
       "topic": "reports",
       "status": "covered",
-      "note": "USDA December WASDE: world wheat crop raised to about 829 Mt, Russia's wheat exports cut to 38 Mt. USDA site blocked; read via Interfax.",
-      "url": "https://www.interfax.ru/business/1134833"
+      "note": "OPEC monthly report: 2026 oil demand growth cut to 120 kb/d; OPEC+ output up 171 kb/d in November.",
+      "url": "https://www.interfax.ru/business/1135527"
     },
     {
       "topic": "metals",
       "status": "covered",
-      "note": "Gold headed for a weekly loss of about 4% on a firm dollar and Fed outlook; silver near $43. No copper news found.",
-      "url": "https://www.thehindubusinessline.com/markets/gold/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook/article71802795.ece"
+      "note": "Silver fell about 5.4% last week on MCX vs gold's 2%; Nornickel sees a 0.7 Mt refined copper surplus in 2026.",
+      "url": "https://www.thehindubusinessline.com/markets/gold/silver-leads-bullion-slide-as-fed-outlook-weighs/article71813158.ece"
     },
     {
       "topic": "money",
       "status": "covered",
-      "note": "Fed raised rates to 4-4.25% and signaled more in 2027. US CPI 3.7% in November. Bank of Japan may raise rates 17-18 Dec.",
-      "url": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high"
+      "note": "Fed hike weighs on bullion; ECB, Bank of England and Bank of Japan decide this week; US producer prices Tuesday.",
+      "url": "https://www.thehindubusinessline.com/markets/gold/silver-leads-bullion-slide-as-fed-outlook-weighs/article71813158.ece"
     },
     {
       "topic": "politics",
       "status": "covered",
-      "note": "US House passed a war powers resolution on Iran, 213-208. Eisenkot replaced Netanyahu as Israel's PM. US to extend China truce.",
-      "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
+      "note": "G20 in Miami: Lula to meet Xi, no Trump one-on-one set; Iran struck a Kuwaiti airbase, Kuwait condemns.",
+      "url": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20"
     }
   ],
   "watch": [
-    "Trump and Xi Jinping meet at the G20 summit in Miami, Mon 14 Dec",
-    "The Bank of Japan (Japan's central bank) decides on rates, 17-18 Dec",
+    "G20 summit in Miami ends, Tue 15 Dec: will the US-China truce be extended?",
+    "US producer prices (what businesses get paid), Tue 15 Dec",
+    "The Bank of Japan (Japan's central bank) decides on rates, 17-18 Dec; Europe's and Britain's central banks also decide this week",
     "China's November imports by supplier country, Sun 20 Dec"
   ]
 }
