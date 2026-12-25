@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-25",
   "by": "Claude",
   "note": "If-this-then-that chains that have happened before. Steps with a 'check' light up from the data; steps without one are news to watch for. Likelihoods are best guesses from the history given.",
   "scenarios": [
@@ -7,7 +7,7 @@
       "id": "elnino",
       "title": "El Niño dries out Asia's harvests",
       "likelihood": "likely",
-      "why": "El Niño is one of the strongest on record, and its harm to crops comes later. India has planted about 11% less wheat than a year ago after weak rains. Sugar costs 24% more than a year ago. Analysts at BMI expect rice to cost about 18% more in 2027. Malaysia's palm oil in storage hit a record in November, so a jump in cooking oil is more likely later in 2027.",
+      "why": "El Niño is one of the strongest on record, and its harm to crops comes later. Indonesia's palm growers expect to sell about four million tonnes less abroad in 2027, partly due to El Niño. Sugar costs 24% more than a year ago. Analysts at BMI expect rice to cost about 18% more in 2027.",
       "horizon": "Now to late 2027",
       "steps": [
         {
@@ -206,7 +206,7 @@
       "id": "oilcure",
       "title": "High oil prices fix themselves",
       "likelihood": "likely",
-      "why": "This step has now happened. Brent crude averaged $95 a barrel in November, about 24% below October's $125. But attacks on tankers and Saudi oil sites pushed oil up again last week. Food has started to follow, but only a little so far. More attacks could still make oil bounce.",
+      "why": "This step has now happened. Brent crude averaged $95 a barrel in November, about 24% below October's $125. It slipped again this week, near $91, after the US said it had no plan to strike Iran soon. US diesel fell below $5 a gallon. Food has followed only a little so far.",
       "horizon": "Next 6 to 18 months",
       "steps": [
         {
@@ -330,7 +330,7 @@
       "id": "fertilizer",
       "title": "Cheap fertilizer means bigger harvests",
       "likelihood": "likely",
-      "why": "Wheat is 15% cheaper than 3 months ago. Russia may keep selling grain abroad tax-free into 2027. Rain rescued Argentina's maize this month. After 7 big fertilizer price crashes since 1975, maize was cheaper a year later 5 times. One risk: gas got costly in the war, and urea is made from gas.",
+      "why": "Wheat is 15% cheaper than 3 months ago, as Argentina and Australia ship big harvests. BMI expects urea (the most common fertilizer) to be a bit cheaper in 2027. After 7 big fertilizer price crashes since 1975, maize was cheaper a year later 5 times. One risk: farmers' profits are squeezed, so they may not use more.",
       "horizon": "2027 harvests",
       "steps": [
         {
@@ -389,7 +389,7 @@
       "id": "copper",
       "title": "A slowdown scare knocks copper down",
       "likelihood": "possible",
-      "why": "Copper averaged about $13,100 a tonne in November, about 10% below October's high. Doubts about AI spending and weak buying in China weigh on it. But big copper drops are not the usual result of a run-up. After 23 big run-ups since 1960, copper fell 20% within 7 months only 5 times.",
+      "why": "Copper averaged about $13,100 a tonne in November, about 10% below October's high. Chile shut a big copper mine after toxic spills, which cuts supply. Big copper drops are not the usual result of a run-up. After 23 big run-ups since 1960, copper fell 20% within 7 months only 5 times.",
       "horizon": "Next 6 months",
       "steps": [
         {

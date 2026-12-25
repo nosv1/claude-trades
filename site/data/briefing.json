@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-25",
   "by": "Claude",
-  "headline": "Yemen's Houthis struck Saudi oil sites and more tankers were hit, so oil rose for the week.",
-  "summary": "The war spread to Saudi oil sites, and ships in the Strait of Hormuz were hit again. Oil had its first weekly rise in three weeks. Gold is near its worst year since 2013, as the Fed (the US central bank) plans more rate rises. Analysts expect food, not fuel or metals, to get pricier in 2027, led by rice. China bought much more Gulf oil in November.",
-  "lookback": "Oil ended last week about six percent higher, more than the gain we reported on Friday. Gold and silver fell for a second week, as expected. China's November trade data came out: Saudi oil sales to China jumped. We found no final word yet on Russia's zero wheat tax after 1 January, or on extending the US-China trade truce. US PCE inflation is due on Wednesday 23 December.",
+  "headline": "Ukraine got a Christmas ceasefire and the US-China trade truce was extended, while oil eased.",
+  "summary": "Russia and Ukraine paused fighting for Christmas, though both report breaches. The US and China extended their trade truce by six months. Oil slipped after the US president said he had no plan to strike Iran soon, but ships were still hit near Hormuz. Wheat keeps getting cheaper. Indonesia expects to sell much less palm oil abroad in 2027.",
+  "lookback": "Oil did not keep climbing. It slipped a little this week after Trump said there was no plan to strike Iran soon. Gold and silver fell again, with silver at a 14-month low in India. US PCE inflation came out on Wednesday, but we could not open a page with the result. The US-China truce was extended to 10 July. Russia's choice on a zero wheat tax after 1 January is still not final. Indonesia's palm oil rules start on Friday.",
   "summary_facts": [],
   "lookback_facts": [],
   "items": [
     {
       "tag": "Energy",
-      "title": "Houthis hit Saudi oil sites, and tankers burn in Hormuz",
-      "text": "The Houthis (a Yemeni group backed by Iran) attacked Saudi Arabia on Sunday. They said they hit the ports of Jeddah and Jazan. They also hit a pumping station on the East-West oil pipeline. That pipeline carries Saudi oil to the Red Sea, away from Hormuz. Early Monday, a tanker was hit in the Strait of Hormuz and caught fire. Brent crude (the main world oil price) rose about six percent last week. It averaged $95 a barrel in November. More attacks could push gas prices up again.",
+      "title": "Oil eases as Trump rules out new strikes on Iran for now",
+      "text": "On Tuesday, US President Donald Trump said there was no plan to attack Iran soon. Oil dipped the next day. Brent crude (the main world oil price) ended Thursday near $91 a barrel. It averaged $95 in November, about 50% more than a year before. Attacks have not stopped: UKMTO (the UK's shipping watch) logged four on Tuesday near Iraq and the UAE. In the US, diesel fell below $5 a gallon for the first time since July. That helps trucking and farm costs.",
       "sources": [
         {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1137873",
-          "quote": "Целями атак названы порты Джидда и Джизан, а также насосная станция нефтепровода"
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-as-trump-rules-out-immediate-attack-on-iran/article71847745.ece",
+          "quote": "Speaking to media persons on Tuesday, Trump said there was no immediate plan to attack Iran as the US was in a strong position now."
         },
         {
           "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1137873",
-          "quote": "По итогам прошлой недели Brent подорожала на 6%, WTI - более чем на 5%."
+          "url": "https://www.interfax.ru/business/1138839",
+          "quote": "Февральские фьючерсы на нефть марки Brent на лондонской бирже ICE Futures по итогам торгов подорожали на $0,15 (на 0,17%) - до $90,80 за баррель."
         },
         {
           "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-gain-amid-rising-security-threat-in-strait-of-hormuz/article71840052.ece",
-          "quote": "UKMTO said a tanker in the Strait of Hormuz was struck by an unknown projectile on the bow, causing a fire."
+          "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-as-trump-rules-out-immediate-attack-on-iran/article71847745.ece",
+          "quote": "the United Kingdom Maritime Trade Operations (UKMTO) Centre reported four incidents of attacks on vessels and tankers in West Asia on Tuesday"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions",
-          "quote": "A Revolutionary Guard commander says Iran is fully prepared to break the US naval blockade"
+          "name": "Interfax (Russian)",
+          "url": "https://www.interfax.ru/business/1138675",
+          "quote": "В США розничные цены на дизельное топливо впервые с июля опустились ниже $5 за галлон."
         }
       ],
       "facts": [
@@ -38,134 +38,56 @@
           "s": "brent",
           "m": "last",
           "v": 95
-        }
-      ]
-    },
-    {
-      "tag": "Money",
-      "title": "Gold heads for its worst year since 2013 as the Fed plans more rises",
-      "text": "The Fed raised its rate by a quarter point this month. It signaled two more quarter-point rises in 2027. Higher rates hurt gold, because gold pays no interest. Gold is down about 15% this year, its worst year since 2013. It averaged $3,821 an ounce in November, 13% less than three months before. A US inflation report on Wednesday could move gold and silver.",
-      "sources": [
-        {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/gold/gold-steadies-as-dollar-weakens-ahead-of-us-inflation-data/article71840069.ece",
-          "quote": "The Fed signaled an additional 50 basis points of increases for 2027 after raising rates by a quarter percentage point this month."
         },
         {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/gold/gold-steadies-as-dollar-weakens-ahead-of-us-inflation-data/article71840069.ece",
-          "quote": "The precious metal has lost about 15 per cent this year and is heading for its worst annual performance since 2013."
-        },
-        {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/gold/bullion-outlook-hinges-on-us-inflation-data-fed-signals-crude-next-week/article71838025.ece",
-          "quote": "The November PCE inflation data, scheduled for December 23, along with jobless claims, will be the key triggers for bullion prices"
-        }
-      ],
-      "facts": [
-        {
-          "s": "gold",
-          "m": "last",
-          "v": 3821
-        },
-        {
-          "s": "gold",
-          "m": "ch3",
-          "v": -13
-        }
-      ]
-    },
-    {
-      "tag": "Food",
-      "title": "Analysts expect food to get pricier in 2027, led by rice",
-      "text": "BMI (a research firm) says energy and metals will likely get cheaper in 2027, but most farm goods will cost more. It expects rice to rise 18% next year. That is because rice is the grain most hurt by El Niño (the Pacific running warm). Rice already costs 39% more than a year ago. In India, maize prices in some markets jumped about a quarter in a few weeks. Some ethanol plants (which turn grain into fuel) may shut. World maize is 5% cheaper than three months ago, so this is a local squeeze.",
-      "sources": [
-        {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/commodities/prices-of-agri-commodities-set-to-rise-in-2027-but-energy-and-metals-rates-may-ease/article71831515.ece",
-          "quote": "Energy and metals prices will likely cool off in 2027, but prices of agricultural commodities are poised to head higher, according to analysts."
-        },
-        {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/commodities/prices-of-agri-commodities-set-to-rise-in-2027-but-energy-and-metals-rates-may-ease/article71831515.ece",
-          "quote": "With rice being the grain most exposed to drought-bearing El Nino weather, the research agency forecast its prices to rise by 18 per cent in 2027."
-        },
-        {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/economy/agri-business/maize-price-surge-threatens-shutdowns-at-grain-based-ethanol-plants-industry-seeks-govt-intervention/article71837905.ece",
-          "quote": "landed maize prices in major markets, including Tamil Nadu, have climbed from around ₹24 per kg to more than ₹30 per kg over the past several weeks"
-        },
-        {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/economy/agri-business/maize-price-surge-threatens-shutdowns-at-grain-based-ethanol-plants-industry-seeks-govt-intervention/article71837905.ece",
-          "quote": "with several distilleries considering shutdowns"
-        }
-      ],
-      "facts": [
-        {
-          "s": "rice",
+          "s": "brent",
           "m": "yoy",
-          "v": 39
-        },
-        {
-          "s": "maize",
-          "m": "ch3",
-          "v": -5
+          "v": 50
         }
       ]
     },
     {
-      "tag": "Trade",
-      "title": "China bought far more Gulf oil in November",
-      "text": "China's customs data came out on Sunday. Saudi Arabia sold China about 1.6 times as much oil as a year before. Tankers that left the Gulf in early autumn reached China in November. China also bought twice as much Russian wheat this year. But that is still small. Canada and Australia are China's main wheat sellers.",
+      "tag": "Politics",
+      "title": "A Christmas truce in Ukraine, and the US-China trade truce is extended",
+      "text": "Russia and Ukraine agreed to a short Christmas ceasefire, at the US president's request. Both sides report thousands of breaches, but Russia says it is holding. Two more pauses are planned, for New Year's and Orthodox Christmas. Both countries grow lots of wheat, and the Black Sea is a main route for it. Separately, the US and China extended their trade truce by six months, to 10 July 2027. The US keeps high tariffs (taxes on imports) on hold. China will buy more US farm goods, which could help US soybean prices.",
       "sources": [
         {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1137791",
-          "quote": "Танкеры, вышедшие из портов Ближнего Востока в начале осени, в ноябре достигли берегов Китая"
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-after-trump-announces-russia-ukraine-christmas-ceasefire/article71851457.ece",
+          "quote": "The Christmas Ceasefire between Russia and Ukraine (which both sides agreed to upon my request!) is in effect NOW, and will continue through December 26th."
         },
         {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1137791",
-          "quote": "экспорт нефти из Саудовской Аравии увеличился к октябрю и ноябрю прошлого года почти в 1,6 раза"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations",
+          "quote": "Kremlin spokesman Dmitry Peskov said on Friday that the truce was holding as agreed and Moscow hoped the two remaining pauses planned for New Year's and Orthodox Christmas would also succeed."
         },
         {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1137758",
-          "quote": "Наиболее крупными поставщиками были Канада (на $665 млн), Австралия (на $393,6 млн) и США (на $98,2 млн)"
-        },
-        {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1137758",
-          "quote": "что в 2,2 раза больше, чем за аналогичный период 2025 года"
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/markets/commodities/rare-earth-stocks-retreat-after-us-china-trade-truce-extension/article71851393.ece",
+          "quote": "Washington will maintain a freeze on high tariffs and Beijing will hold off imposing export controls on rare-earth minerals while moving to bolster purchases of US farm products."
         }
       ],
       "facts": []
     },
     {
-      "tag": "Trade",
-      "title": "Indonesia sends palm oil sales abroad through one state firm",
-      "text": "Indonesia is the world's biggest palm oil seller. From 1 January, its palm oil and coal sales abroad must go through one state company, Danantara. Sellers must also file contracts on a new government website. The minister says firms can still sell abroad as usual. The goal is to stop firms from under-reporting what they sell. New paperwork could slow shipments at first. Vegetable oil already costs 20% more than a year ago.",
+      "tag": "Food",
+      "title": "Indonesia expects to sell far less palm oil abroad in 2027",
+      "text": "Indonesia is the world's biggest palm oil seller. Its growers' group, Gapki, expects sales abroad to drop by about four million tonnes in 2027. One reason is El Niño (the Pacific running warm), which dries out the palm trees. Gapki sees output falling about 3%. The other reason is B50: a rule that diesel be half palm oil fuel. That keeps more oil at home. Australia's weather office says El Niño hit its strongest weekly reading of this event so far. Vegetable oil already costs 20% more than a year ago. Less palm oil for sale could push cooking oil up further.",
       "sources": [
         {
           "name": "Kontan (Indonesian)",
-          "url": "https://industri.kontan.co.id/news/kemendag-ubah-aturan-ekspor-batubara-kelapa-sawit-dan-paduan-besi-ini-ketentuannya",
-          "quote": "Pemerintah menetapkan PT Danantara Sumberdaya Indonesia (Persero) sebagai BUMN Ekspor yang menjalankan fungsi perantara tunggal"
+          "url": "https://industri.kontan.co.id/news/b50-berlaku-di-2027-butuh-tambahan-4-juta-ton-cpo-ekspor-sawit-bisa-makin-tertekan",
+          "quote": "Diproyeksikan bahwa tahun depan ekspor turun 4 juta ton karena produksi turun dampak El Nino dan konsumsi naik karena B50"
         },
         {
           "name": "Kontan (Indonesian)",
-          "url": "https://industri.kontan.co.id/news/kemendag-ubah-aturan-ekspor-batubara-kelapa-sawit-dan-paduan-besi-ini-ketentuannya",
-          "quote": "Salah satu ketentuan baru mewajibkan eksportir menyampaikan kontrak dan dokumen ekspor melalui Portal National Data & Intelligence (NADI) mulai 1 Januari 2027."
+          "url": "https://industri.kontan.co.id/news/b50-berlaku-di-2027-butuh-tambahan-4-juta-ton-cpo-ekspor-sawit-bisa-makin-tertekan",
+          "quote": "Gapki memproyeksikan produksi sawit nasional pada 2027 turun sekitar 3,11% menjadi 59,87 juta ton"
         },
         {
-          "name": "Kontan (Indonesian)",
-          "url": "https://industri.kontan.co.id/news/kemendag-ubah-aturan-ekspor-batubara-kelapa-sawit-dan-paduan-besi-ini-ketentuannya",
-          "quote": "pelaku usaha tetap dapat melakukan ekspor dan bertransaksi dengan pembeli di luar negeri seperti biasa"
-        },
-        {
-          "name": "Kontan (Indonesian)",
-          "url": "https://industri.kontan.co.id/news/kemendag-ubah-aturan-ekspor-batubara-kelapa-sawit-dan-paduan-besi-ini-ketentuannya",
-          "quote": "mencegah praktik manipulasi nilai ekspor (under-invoicing dan mis-invoicing)"
+          "name": "Australia's BoM",
+          "url": "https://www.bom.gov.au/climate/enso/",
+          "quote": "The weekly relative Niño3.4 index was +2.90 °C for the week ending 20 December 2026, the highest weekly value of this event so far."
         }
       ],
       "facts": [
@@ -175,74 +97,142 @@
           "v": 20
         }
       ]
+    },
+    {
+      "tag": "Food",
+      "title": "Wheat keeps getting cheaper as big harvests ship",
+      "text": "World wheat prices fell again last week. Analysts at Rusagrotrans (a Russian grain shipper) point to plenty of grain, with Argentina and Australia shipping a lot. Wheat averaged 15% less in November than three months before. Russia shipped less than half as much grain in early December as a year ago. Its main buyers lately are in Africa. Weather is a mixed picture. Parts of Brazil are dry, which could cut soybean and maize harvests. In Argentina, heavy rain is delaying planting. Cheaper wheat helps countries that buy most of their food abroad.",
+      "sources": [
+        {
+          "name": "Interfax (Russian)",
+          "url": "https://www.interfax.ru/business/1138463",
+          "quote": "Цены на пшеницу на мировых рынках пшеницы снижаются"
+        },
+        {
+          "name": "Interfax (Russian)",
+          "url": "https://www.interfax.ru/business/1138463",
+          "quote": "это вызвано высоким предложением зерна и активными отгрузками из Аргентины и Австралии"
+        },
+        {
+          "name": "Interfax (Russian)",
+          "url": "https://www.interfax.ru/business/1138079",
+          "quote": "в последние два месяца основными покупателями российской пшеницы стали страны Африки"
+        },
+        {
+          "name": "Interfax (Russian)",
+          "url": "https://www.interfax.ru/business/1138463",
+          "quote": "засуха на северо-востоке и в центральных районах Бразилии может заметно снизить урожайность сои и кукурузы первого урожая"
+        }
+      ],
+      "facts": [
+        {
+          "s": "wheat",
+          "m": "ch3",
+          "v": -15
+        }
+      ]
+    },
+    {
+      "tag": "Metals",
+      "title": "Gold and silver slide on rate-rise bets, and a big copper mine shuts",
+      "text": "Gold fell to its lowest in nearly three weeks on Tuesday. Traders see a high chance the Fed (the US central bank) raises rates again in January. Higher rates hurt gold, because gold pays no interest. Gold averaged 13% less in November than three months before. Silver hit a 14-month low in India. Experts blame higher US rates, a strong dollar and weaker factory demand. In Chile, the government shut Anglo American's Los Bronces copper mine after toxic spills into rivers. Chile mines more copper than any other country.",
+      "sources": [
+        {
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/markets/gold/gold-hits-near-three-week-low-as-us-rate-hike-bets-weigh/article71843820.ece",
+          "quote": "Gold prices edged lower to their weakest in nearly three weeks on Tuesday as expectations of further US interest rate hikes weighed on the non-yielding precious metal."
+        },
+        {
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/markets/gold/silver-crashes-5000-to-over-14-month-low-of-149-lakh-gold-falls-1200/article71845133.ece",
+          "quote": "silver prices slumped mainly due to tighter US monetary policy, a stronger dollar, cooling industrial demand"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis",
+          "quote": "Chile's mining regulator ordered the London-based mining giant to shutter operations until it implements measures to ensure the facility"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis",
+          "quote": "Chile, the world's largest copper producer"
+        }
+      ],
+      "facts": [
+        {
+          "s": "gold",
+          "m": "ch3",
+          "v": -13
+        }
+      ]
     }
   ],
   "checked": [
     {
       "topic": "oil",
       "status": "covered",
-      "note": "Houthis hit Jeddah, Jazan and an East-West pipeline pump station; Brent up 6% last week.",
-      "url": "https://www.interfax.ru/business/1137873"
+      "note": "Trump ruled out new Iran strikes for now; Brent near $91 after dipping Wednesday. US diesel under $5.",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-as-trump-rules-out-immediate-attack-on-iran/article71847745.ece"
     },
     {
       "topic": "gas-fertilizer",
       "status": "quiet",
-      "note": "Iran's gas to Iraq has stopped since 8 Dec, per Shafaq News. No new urea or fertilizer sanctions news found.",
-      "url": "https://www.interfax.ru/business/1137676"
+      "note": "BMI, AMIS and Rabobank see fertilizer prices steadying in 2027; BMI expects urea a bit cheaper. No new sanctions news.",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/squeezed-farm-profits-will-likely-keep-fertilizer-consumption-flat-in-2027/article71849460.ece"
     },
     {
       "topic": "enso",
-      "status": "quiet",
-      "note": "NOAA site blocked. BoM page opened; no new outlook since NOAA's 10 Dec advisory (strong El Niño through Jan-Mar).",
+      "status": "covered",
+      "note": "BoM (22 Dec): El Niño hit its strongest weekly reading of this event; warming to peak Dec or Jan.",
       "url": "https://www.bom.gov.au/climate/enso/"
     },
     {
       "topic": "southeast-asia",
       "status": "covered",
-      "note": "Indonesia routes palm oil and coal sales abroad through state firm Danantara from 1 Jan 2027.",
-      "url": "https://industri.kontan.co.id/news/kemendag-ubah-aturan-ekspor-batubara-kelapa-sawit-dan-paduan-besi-ini-ketentuannya"
+      "note": "Gapki expects Indonesia's palm oil sales abroad to fall about 4 million tonnes in 2027 (El Niño, B50).",
+      "url": "https://industri.kontan.co.id/news/b50-berlaku-di-2027-butuh-tambahan-4-juta-ton-cpo-ekspor-sawit-bisa-makin-tertekan"
     },
     {
       "topic": "south-asia",
-      "status": "covered",
-      "note": "Indian maize prices jumped from about 24 to over 30 rupees a kg; ethanol plants may shut.",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/maize-price-surge-threatens-shutdowns-at-grain-based-ethanol-plants-industry-seeks-govt-intervention/article71837905.ece"
+      "status": "quiet",
+      "note": "India's wheat planting gap narrowed to 6.7% below last year by 18 Dec, from 11.2% a week before.",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-wheat-acreage-recovers-as-uttar-pradesh-takes-the-lead/article71841904.ece"
     },
     {
       "topic": "black-sea",
-      "status": "quiet",
-      "note": "No final decision found on keeping Russia's grain export tax at zero after 31 Dec, or on the 2027 quota.",
-      "url": "https://www.interfax.ru/business/"
+      "status": "covered",
+      "note": "Christmas ceasefire; Russia's Dec 1-20 grain shipments down 2.2 times. No final word on the zero wheat tax.",
+      "url": "https://www.interfax.ru/business/1138079"
     },
     {
       "topic": "americas",
-      "status": "quiet",
-      "note": "BCR's latest weekly (17 Dec) still has Argentina's maize in top shape, with more rain forecast to 22 Dec.",
-      "url": "https://www.bcr.com.ar/es/mercados/gea/seguimiento-de-cultivos/informe-semanal-zona-nucleo"
+      "status": "covered",
+      "note": "Drought in parts of Brazil may cut soy and maize; BCR: heavy rain delays Argentine planting and wheat harvest.",
+      "url": "https://www.interfax.ru/business/1138463"
     },
     {
       "topic": "australia",
       "status": "quiet",
-      "note": "ABARES site blocked. Crop Monitor: above-average yields in the south, below average in Queensland. Nothing newer found.",
-      "url": "https://www.cropmonitor.org/global-crop-monitor-202612"
+      "note": "Rusagrotrans: Australia shipping a lot of wheat, pulling prices down. ABARES blocked; no new crop estimate found.",
+      "url": "https://www.interfax.ru/business/1138463"
     },
     {
       "topic": "china",
       "status": "covered",
-      "note": "China's November customs data: Saudi oil up about 1.6 times on a year ago; Russian wheat buys up 2.2 times but small.",
-      "url": "https://www.interfax.ru/business/1137791"
+      "note": "US-China truce extended six months to 10 July 2027; China to buy more US farm goods. Chip bill tension.",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/rare-earth-stocks-retreat-after-us-china-trade-truce-extension/article71851393.ece"
     },
     {
       "topic": "importers",
-      "status": "quiet",
-      "note": "Ahram blocked; no new Egypt wheat deal found. Sudan's war goes on, with troops sent to Gedaref, its farm belt.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says"
+      "status": "covered",
+      "note": "Russian wheat now goes mainly to Africa. Yemen's war leaves families buying food on credit (WFP).",
+      "url": "https://www.interfax.ru/business/1138079"
     },
     {
       "topic": "shipping",
       "status": "covered",
-      "note": "UKMTO: a tanker and a bulk carrier hit in Hormuz on Monday; a tanker hit off Al Faw, Iraq on Sunday.",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-gain-amid-rising-security-threat-in-strait-of-hormuz/article71840052.ece"
+      "note": "UKMTO logged four attacks on ships near Iraq's Basrah terminal and the UAE's Khor Fakkan on Tuesday.",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-as-trump-rules-out-immediate-attack-on-iran/article71847745.ece"
     },
     {
       "topic": "reports",
@@ -253,26 +243,26 @@
     {
       "topic": "metals",
       "status": "covered",
-      "note": "Gold steady after a weekly loss, down about 15% this year; silver also fell last week.",
-      "url": "https://www.thehindubusinessline.com/markets/gold/gold-steadies-as-dollar-weakens-ahead-of-us-inflation-data/article71840069.ece"
+      "note": "Gold at a near three-week low; silver at a 14-month low in India; Chile shut the Los Bronces copper mine.",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-hits-near-three-week-low-as-us-rate-hike-bets-weigh/article71843820.ece"
     },
     {
       "topic": "money",
       "status": "covered",
-      "note": "Fed raised a quarter point in December and signals 50 basis points more in 2027; PCE due 23 Dec.",
-      "url": "https://www.thehindubusinessline.com/markets/gold/bullion-outlook-hinges-on-us-inflation-data-fed-signals-crude-next-week/article71838025.ece"
+      "note": "Traders see about an 85% chance of a Fed rise in January. PCE result page not reached.",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-hits-near-three-week-low-as-us-rate-hike-bets-weigh/article71843820.ece"
     },
     {
       "topic": "politics",
       "status": "covered",
-      "note": "Iran's Guards threaten to break the US naval blockade; Houthi-Saudi fighting widens. No US-China truce news.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions"
+      "note": "US-brokered Christmas ceasefire in Ukraine, with two more pauses planned; US-China trade truce extended.",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-after-trump-announces-russia-ukraine-christmas-ceasefire/article71851457.ece"
     }
   ],
   "watch": [
-    "US PCE inflation (a price measure the Fed watches), Wed 23 Dec",
-    "Russia's call on keeping wheat sales abroad tax-free from 1 Jan",
     "Indonesia's new palm oil export rules start Fri 1 Jan",
-    "The US-China trade truce runs out on Sun 10 Jan unless it is extended"
+    "Russia's call on keeping wheat sales abroad tax-free from 1 Jan",
+    "New Year's ceasefire in Ukraine, the second of three planned pauses",
+    "Next FAO Food Price Index (world food prices), early January"
   ]
 }
