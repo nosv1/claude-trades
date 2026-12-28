@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "by": "Claude",
   "note": "If-this-then-that chains that have happened before. Steps with a 'check' light up from the data; steps without one are news to watch for. Likelihoods are best guesses from the history given.",
   "scenarios": [
@@ -206,7 +206,7 @@
       "id": "oilcure",
       "title": "High oil prices fix themselves",
       "likelihood": "likely",
-      "why": "This step has now happened. Brent crude averaged $95 a barrel in November, about 24% below October's $125. It slipped again this week, near $91, after the US said it had no plan to strike Iran soon. US diesel fell below $5 a gallon. Food has followed only a little so far.",
+      "why": "This step has now happened. Brent crude averaged $95 a barrel in November, about 24% below October's $125. It stayed near $91 this week. Attacks on tankers near Hormuz keep it from falling further. The US has offered Iran direct talks. Food has followed only a little so far.",
       "horizon": "Next 6 to 18 months",
       "steps": [
         {
@@ -260,7 +260,7 @@
       "id": "exportban",
       "title": "A ban on food sales sets off a panic",
       "likelihood": "possible",
-      "why": "Governments sometimes stop selling food abroad when it gets expensive at home. Rice is up 39% in a year. India sells about a quarter of the world's rice and is weighing a tax on it. Indian ethanol makers now also ask for a ban on selling broken rice abroad. Russia may keep its wheat sales tax-free. A tax is milder than a ban, so this stays possible.",
+      "why": "Governments sometimes stop selling food abroad when it gets expensive at home. Rice is up 39% in a year. India sells about a quarter of the world's rice and is weighing a tax on it. Russia, the top wheat seller, will keep its wheat sales abroad tax-free until the end of March. A wheat ban looks unlikely soon, so this stays possible.",
       "horizon": "Any time",
       "steps": [
         {
