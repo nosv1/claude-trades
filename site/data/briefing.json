@@ -1,83 +1,36 @@
 {
-  "date": "2026-12-28",
+  "date": "2027-01-01",
   "by": "Claude",
-  "headline": "Russia keeps its wheat sales abroad tax-free until March, while a new tanker attack keeps oil from falling.",
-  "summary": "Russia will charge no tax on wheat it sells abroad until the end of March. That keeps a key grain cheap. But Russia is selling about a third less grain, and Egypt is buying less from it. A tanker was hit near Hormuz, so oil held steady. The US struck Cuba, and a new US chip law could strain the trade truce with China.",
-  "lookback": "Russia's wheat tax choice was already made when we wrote. The government had decided by 24 December to keep it at zero until the end of March. We said it was not final, so we missed that. The Christmas truce in Ukraine ended on Friday night. Russian missiles hit Kyiv about an hour later. Oil barely moved over the holiday. Indonesia's new palm oil rules still start on Friday. The next FAO Food Price Index is not out yet.",
+  "headline": "The US puts a new tax on copper coming in, and oil jumps on talk of new strikes on Iran.",
+  "summary": "Trump put a tariff (a tax on goods coming in) on refined copper from 1 January, and copper prices jumped. Oil slipped midweek, then jumped on reports of possible new US strikes on Iran. India had its warmest year on record as El Niño stays strong. Indonesia's new palm oil export rules and the EU's ban on Russian LNG both started on 1 January.",
+  "lookback": "Both things we flagged for 1 January happened. Indonesia's new palm oil export rules started, and so did the EU's ban on Russian LNG. The New Year pause in Ukraine began, but each side said the other broke it thousands of times. They swapped hundreds of prisoners. The Kremlin says new peace talks could come in January. We found no concrete step yet from China on the US chip law. Oil did not stay calm: it slipped, then jumped. The FAO Food Price Index is not out yet.",
   "summary_facts": [],
   "lookback_facts": [],
   "items": [
     {
-      "tag": "Food",
-      "title": "Russia keeps wheat sales abroad tax-free until March",
-      "text": "Russia sells more wheat than any other country. Its government will charge no tax on wheat, maize and barley sold abroad until the end of March. That helps keep Russian grain cheap for buyers. But Russia is selling much less. IKAR (a Russian farm research group) expects grain sales abroad to fall about a third from July to December. Trouble at Black Sea ports pushed ships north to the Baltic Sea. Shipping across the Black Sea now costs about four times the usual price, mostly as a war-risk fee. Wheat averaged 15% less in November than three months before.",
+      "tag": "Energy",
+      "title": "Oil jumps on talk of new US strikes on Iran",
+      "text": "Brent crude (the main world oil price) slipped on Wednesday, after US oil stocks grew more than expected. Then on Thursday it jumped more than 4.5%, to above $88 a barrel. US news sites reported that Trump is weighing new strikes on Iran. Iran's military said seven tankers hit sea mines near the Strait of Hormuz overnight. Brent averaged $95 in November, about 50% more than a year before. Also, the EU's ban on Russian LNG (gas cooled to a liquid for shipping) started on 1 January.",
       "sources": [
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+          "quote": "Brent crude, the international benchmark, rose more than 4.5 percent on Thursday, topping $88 a barrel."
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran",
+          "quote": "Iran’s military said on Thursday that seven oil tankers struck naval mines near the waterway overnight"
+        },
+        {
+          "name": "Interfax (Russian)",
+          "url": "https://www.interfax.ru/business/1139810",
+          "quote": "Американский институт нефти сообщил, что запасы нефти в Соединенных Штатах за прошлую неделю выросли на 8,5 млн баррелей."
+        },
         {
           "name": "Kommersant (Russian)",
-          "url": "https://www.kommersant.ru/doc/9207638",
-          "quote": "Правительство продлило до конца марта 2027 года мораторий на экспортные пошлины на пшеницу, кукурузу и ячмень."
-        },
-        {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1138997",
-          "quote": "снизит экспорт зерна на 34%, до 22,8 млн тонн с 34,2 млн тонн за аналогичный период прошлого сельхозгода"
-        },
-        {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1138997",
-          "quote": "Иными словами, около $90, или почти 80% стоимости перевозки, - это плата за военный риск"
-        }
-      ],
-      "facts": [
-        {
-          "s": "wheat",
-          "m": "ch3",
-          "v": -15
-        }
-      ]
-    },
-    {
-      "tag": "Trade",
-      "title": "Egypt buys less Russian grain, while China buys more",
-      "text": "IKAR also tracked who is buying Russia's grain. Iran is still the biggest buyer, but it bought a fifth less. Egypt, one of the world's top wheat buyers, cut its purchases from Russia almost in half. Turkey bought far less too. China bought almost twice as much and is now a top-three buyer. Pakistan also plans to buy up to 2.5 million tonnes of wheat abroad this season. With wheat cheap and plentiful, buyers can shop around.",
-      "sources": [
-        {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1138997",
-          "quote": "Египет снизил закупки на 46%, Турция - с 3,9 млн до 0,5 млн тонн. В то же время Китай нарастил импорт почти в 1,9 раза и впервые вошел в тройку лидеров."
-        },
-        {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1138463",
-          "quote": "Правительство Пакистана одобрило импорт до 2,5 млн тонн пшеницы в 2026/27 сезоне (июль-июнь)."
-        }
-      ],
-      "facts": []
-    },
-    {
-      "tag": "Energy",
-      "title": "A tanker hit near Hormuz keeps oil steady, and an EU gas ban starts",
-      "text": "Brent crude (the main world oil price) barely moved on Monday, near $91 a barrel. UKMTO (the UK's shipping watch) said a tanker was hit near Oman, in the Strait of Hormuz. A US news site reported that top US officials offered Iran direct talks. Iran has not answered. Brent averaged $95 in November, about 50% more than a year before. Separately, the EU's ban on Russian LNG (gas cooled to a liquid for shipping) starts on 1 January. Europe's gas storage is unusually low. A cold snap could push heating prices up.",
-      "sources": [
-        {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1139296",
-          "quote": "Управление морских торговых операций Великобритании (UKMTO) сообщило, что нефтяной танкер подвергся удару неустановленного боеприпаса вблизи побережья Омана в Ормузском проливе."
-        },
-        {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1139296",
-          "quote": "торгуются по $90,67 за баррель, что на $0,13 (0,14%) ниже, чем на закрытие предыдущих торгов"
-        },
-        {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1139296",
-          "quote": "в котором предлагали прямые переговоры, чтобы \"избежать эскалации\""
-        },
-        {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/commodities/russian-lng-tankers-rushe-to-make-it-to-eu-before-looming-ban/article71863848.ece",
-          "quote": "The continent’s gas inventories are unusually low, exposing it to potential price spikes if supplies are disrupted."
+          "url": "https://www.kommersant.ru/doc/9227677",
+          "quote": "В странах Евросоюза (ЕС) с 1 января 2027 года вступил в силу запрет на импорт российского сжиженного природного газа (СПГ)."
         }
       ],
       "facts": [
@@ -94,55 +47,139 @@
       ]
     },
     {
-      "tag": "Politics",
-      "title": "The US strikes Cuba, and a US chip law strains the China truce",
-      "text": "On Monday, US jets struck a military site and a naval shipyard in Havana, Cuba. The US says it hit drone and missile sites. Cuba denies having such weapons. It says it will try to avoid a wider fight. Separately, Congress passed a law that limits China's access to advanced computer chips. Trump said he would let it become law without signing it. China had warned of strong steps in return if it takes effect. That could test the US-China trade truce, under which China buys more US farm goods.",
+      "tag": "Trade",
+      "title": "The US taxes copper coming in, and copper jumps",
+      "text": "Trump put a 15% tariff on refined copper from 1 January. It doubles to 30% in 2028. Copper jumped more than 8% on the last trading day of 2026. Copper goes into wiring, buildings and data centres. Analysts say the tax won't make more copper. It pulls metal into the US and leaves less for China and others. That can push prices up elsewhere. Copper averaged about $13,100 a tonne in November, about 10% below its October high. The US also raised its tariff on Canadian cars from 25% to 35%.",
       "sources": [
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
-          "quote": "The United States military has attacked Cuba, destroying a military facility and a naval shipyard in the capital, Havana"
+          "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us",
+          "quote": "The new tariff, announced by the White House late on Wednesday, takes effect from Friday and will double to 30 percent in January 2028."
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
-          "quote": "Cuba has neither acquired nor developed offensive weapons to attack US territory"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
-          "quote": "I will allow this misguided Legislation to move forward, but will not sign it"
+          "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us",
+          "quote": "Ultimately, the tariffs won’t create more copper. They will redistribute existing supply, potentially leaving the US well stocked while other regions face tighter availability and higher prices"
         },
         {
           "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/news/world/china-urges-trump-to-block-us-chip-bill-warns-of-resolute-countermeasures/article71856189.ece",
-          "quote": "warned of resolute countermeasures if it is implemented"
-        }
-      ],
-      "facts": []
-    },
-    {
-      "tag": "Money",
-      "title": "Trump attacks the Fed, as gold looks for a floor",
-      "text": "Trump called the Fed (the US central bank) the country's most dangerous enemy. He asked again for lower interest rates. The Fed raised rates in December. Traders see about an 85% chance of another rise in January. Higher rates usually hurt gold, because gold pays no interest. Gold averaged 13% less in November than three months before. Indian gold traders think it could recover in 2027 if central banks keep buying and rate rises stop. The World Gold Council (a gold industry group) sees two paths: a further fall of 10-15% or a rebound of 10-20%.",
-      "sources": [
+          "url": "https://www.thehindubusinessline.com/markets/commodities/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating/article71875351.ece",
+          "quote": "copper prices surged more than 8% on Thursday, the last trading day of 2026"
+        },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia",
-          "quote": "The Federal Reserve, not China, Russia, or anyone else, is our Country’s biggest and most dangerous enemy"
-        },
-        {
-          "name": "Interfax (Russian)",
-          "url": "https://www.interfax.ru/business/1139337",
-          "quote": "Шансы на аналогичное повышение в январе оцениваются рынком в 85%, по данным CMRE FedWatch."
-        },
-        {
-          "name": "The Hindu BusinessLine",
-          "url": "https://www.thehindubusinessline.com/markets/commodities/gold-may-rebound-40-to-5000-in-2027-after-sharp-correction-says-experts/article71861389.ece",
-          "quote": "Higher interest rates and dollar strength could trigger a further 10-15 per cent decline, while lower yields, economic deterioration and financial market uncertainty could support a 10-20 per cent rebound."
+          "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+          "quote": "raising import duties from 25 to 35 percent in a move likely to escalate trade tensions with Canada"
         }
       ],
       "facts": [
+        {
+          "s": "copper",
+          "m": "last",
+          "v": 13100
+        },
+        {
+          "s": "copper",
+          "m": "fromPeak",
+          "v": -10
+        }
+      ]
+    },
+    {
+      "tag": "Weather",
+      "title": "India had its warmest year on record, and El Niño stays strong",
+      "text": "IMD (India's weather office) said 2026 was India's warmest year since 1901. Rain across the year was 14% below normal. IMD expects the very strong El Niño (the Pacific running warm) to last through March, then slowly weaken. It expects more winter rain than usual in the northwest. That rain helps wheat and other winter crops. But hail and warm days are risks. Rice costs 39% more than a year ago, and sugar 24% more. El Niño could keep pushing both up.",
+      "sources": [
+        {
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/economy/agri-business/2026-was-indias-warmest-year-on-record/article71876818.ece",
+          "quote": "India recorded its warmest year since 1901 in 2026 alongside a sharp 14 per cent annual rainfall deficit"
+        },
+        {
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/economy/agri-business/2026-was-indias-warmest-year-on-record/article71876818.ece",
+          "quote": "very strong El Niño conditions currently prevail over the equatorial Pacific Ocean and are likely to persist through the January–March 2027 period before gradually weakening"
+        },
+        {
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/economy/agri-business/2026-was-indias-warmest-year-on-record/article71876818.ece",
+          "quote": "is vital for water management and rabi crops such as wheat, mustard, and pulses"
+        }
+      ],
+      "facts": [
+        {
+          "s": "rice",
+          "m": "yoy",
+          "v": 39
+        },
+        {
+          "s": "fao_sugar",
+          "m": "yoy",
+          "v": 24
+        }
+      ]
+    },
+    {
+      "tag": "Food",
+      "title": "Indonesia's palm oil rules start, and Russia grows record oilseeds",
+      "text": "From 1 January, Indonesia's palm oil sales abroad go through one state firm, DSI. A surveyor's report becomes required from 1 March. In Russia, IKAR (a farm research group) says farmers grew a record oilseed crop, over 35 million tonnes. But IKAR expects Russia's sunflower oil sales abroad to fall about 13% this season. Cooking oil costs 20% more than a year ago.",
+      "sources": [
+        {
+          "name": "Kontan (Indonesian)",
+          "url": "https://nasional.kontan.co.id/news/aturan-ekspor-2027-berubah-eksportir-batubara-dan-sawit-perlu-tahu-ini",
+          "quote": "penyesuaian mekanisme ekspor tersebut akan mulai berlaku pada 1 Januari 2027 melalui Danantara Sumberdaya Indonesia (DSI)"
+        },
+        {
+          "name": "Kontan (Indonesian)",
+          "url": "https://nasional.kontan.co.id/news/aturan-ekspor-2027-berubah-eksportir-batubara-dan-sawit-perlu-tahu-ini",
+          "quote": "kewajiban Laporan Surveyor akan ditambahkan mulai 1 Maret 2027"
+        },
+        {
+          "name": "Interfax (Russian)",
+          "url": "https://www.interfax.ru/business/1139781",
+          "quote": "Россия в 2026 году в очередной раз собрала рекордный урожай масличных культур: по предварительным данным, он превысил 35 млн тонн"
+        },
+        {
+          "name": "Interfax (Russian)",
+          "url": "https://www.interfax.ru/business/1139781",
+          "quote": "экспорта - на 13%, до 3,8 млн тонн (базовый сценарий)"
+        }
+      ],
+      "facts": [
+        {
+          "s": "fao_oils",
+          "m": "yoy",
+          "v": 20
+        }
+      ]
+    },
+    {
+      "tag": "Money",
+      "title": "Higher rates and a strong dollar end a bad year for gold and silver",
+      "text": "Gold and silver had one of the worst years among raw materials. Rising interest rates hurt them, because they pay no interest. A stronger dollar made them cost more in other money. The dollar index (the dollar against six big currencies) rose nearly 9% in 2026. Silver averaged about 28% less in November than three months before. Gold averaged 13% less. Russia's central bank also warned it may need tighter money in 2027 to beat rising prices.",
+      "sources": [
+        {
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/markets/commodities/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating/article71875351.ece",
+          "quote": "War-fuelled inflation forced interest rates higher, thus increasing the opportunity cost of holding non-yielding precious metals."
+        },
+        {
+          "name": "The Hindu BusinessLine",
+          "url": "https://www.thehindubusinessline.com/markets/commodities/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating/article71875351.ece",
+          "quote": "which measures the US currency against six rivals, was on pace to rise nearly 9% in 2026"
+        },
+        {
+          "name": "Interfax (Russian)",
+          "url": "https://www.interfax.ru/business/1139854",
+          "quote": "Тогда в 2027 году, вероятно, потребуется большая жесткость ДКП, чтобы переломить эту инфляционную волну."
+        }
+      ],
+      "facts": [
+        {
+          "s": "silver",
+          "m": "ch3",
+          "v": -28
+        },
         {
           "s": "gold",
           "m": "ch3",
@@ -155,98 +192,98 @@
     {
       "topic": "oil",
       "status": "covered",
-      "note": "Brent flat near $91 Monday. Tanker hit near Oman; US offered Iran direct talks by letter, no answer yet.",
-      "url": "https://www.interfax.ru/business/1139296"
+      "note": "Brent slipped on a US stock build, then jumped over 4.5% on reports of new US strikes on Iran.",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
     },
     {
       "topic": "gas-fertilizer",
       "status": "covered",
-      "note": "EU ban on Russian LNG starts 1 Jan; Europe's gas storage unusually low. No new fertilizer price news.",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/russian-lng-tankers-rushe-to-make-it-to-eu-before-looming-ban/article71863848.ece"
+      "note": "EU ban on Russian LNG in force from 1 Jan; pipeline gas ban planned from 30 Sep. No new urea news found.",
+      "url": "https://www.kommersant.ru/doc/9227677"
     },
     {
       "topic": "enso",
-      "status": "quiet",
-      "note": "BoM's latest (22 Dec) is unchanged: strong El Niño, peak in Dec or Jan, then slow cooling.",
-      "url": "https://www.bom.gov.au/climate/enso/"
+      "status": "covered",
+      "note": "IMD: very strong El Niño to last through Jan-Mar, then weaken. BoM page had an outage notice.",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/2026-was-indias-warmest-year-on-record/article71876818.ece"
     },
     {
       "topic": "southeast-asia",
-      "status": "quiet",
-      "note": "Indonesia's one-door palm oil export rules start 1 Jan via state firm DSI; Gapki says paperwork is simpler; fees set.",
-      "url": "https://industri.kontan.co.id/news/aturan-ekspor-kelapa-sawit-diubah-gapki-bentuk-penyederhanaan-regulasi"
+      "status": "covered",
+      "note": "Indonesia's one-door palm oil exports via DSI start 1 Jan; surveyor report needed from 1 Mar.",
+      "url": "https://nasional.kontan.co.id/news/aturan-ekspor-2027-berubah-eksportir-batubara-dan-sawit-perlu-tahu-ini"
     },
     {
       "topic": "south-asia",
-      "status": "quiet",
-      "note": "India's wheat planting gap widened to 10.3% below last year by 25 Dec. No rice export rule change.",
-      "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-rabi-sowing-tops-90-of-normal-area-even-as-wheat-acreage-trails-by-10/article71865043.ece"
+      "status": "covered",
+      "note": "IMD: 2026 India's warmest year, rain 14% short; above-normal winter rain seen in the northwest.",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/2026-was-indias-warmest-year-on-record/article71876818.ece"
     },
     {
       "topic": "black-sea",
       "status": "covered",
-      "note": "Zero wheat export tax kept to 31 Mar. IKAR: Jul-Dec grain sales down 34%. Christmas truce ended; Kyiv hit.",
-      "url": "https://www.kommersant.ru/doc/9207638"
+      "note": "IKAR: record Russian oilseed crop, sunflower oil sales abroad seen down 13% as Black Sea ports are shut.",
+      "url": "https://www.interfax.ru/business/1139781"
     },
     {
       "topic": "americas",
       "status": "quiet",
-      "note": "Latest reachable page (23 Dec): drought in NE and central Brazil may cut soy and maize. BCR, CONAB, DTN blocked.",
-      "url": "https://www.interfax.ru/business/1138463"
+      "note": "Holiday lull: BCR's latest weekly is 23 Dec. CONAB and Bolsa de Cereales blocked; no new crop estimate.",
+      "url": "https://www.bcr.com.ar/es/mercados/investigacion-y-desarrollo/informativo-semanal"
     },
     {
       "topic": "australia",
       "status": "quiet",
-      "note": "Rusagrotrans: Australian wheat still shipping heavily, keeping prices low. No new crop estimate reachable.",
-      "url": "https://www.interfax.ru/business/1138463"
+      "note": "Only year-end notes that big Southern Hemisphere wheat crops cooled prices. ABARES site blocked.",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating/article71875351.ece"
     },
     {
       "topic": "china",
       "status": "covered",
-      "note": "China nearly doubled Russian grain buying. US chip law to pass unsigned; China warned of countermeasures.",
-      "url": "https://www.interfax.ru/business/1138997"
+      "note": "US copper tariff pulls metal into the US, leaving less for China. No concrete Chinese step on the chip law.",
+      "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us"
     },
     {
       "topic": "importers",
-      "status": "covered",
-      "note": "Egypt cut Russian grain buying 46%; Iran a fifth less. Pakistan approved up to 2.5 Mt of wheat imports.",
-      "url": "https://www.interfax.ru/business/1138997"
+      "status": "quiet",
+      "note": "No new Egypt wheat buying news on reachable pages. Sudan's war is moving toward Ethiopia's border.",
+      "url": "https://www.aljazeera.com/where/egypt/"
     },
     {
       "topic": "shipping",
       "status": "covered",
-      "note": "UKMTO: tanker hit near Oman in Hormuz. Black Sea freight about $100/t vs $20-25 usual, mostly war risk.",
-      "url": "https://www.interfax.ru/business/1139296"
+      "note": "Iran says seven tankers hit mines near Hormuz overnight, 13 in two days. UKMTO site blocked.",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran"
     },
     {
       "topic": "reports",
       "status": "quiet",
-      "note": "Holiday week: IGC's last report is still 19 Nov. FAO and USDA sites blocked; no new report found.",
+      "note": "IGC's latest is still 19 Nov. FAO and USDA sites blocked; no new report during the holidays.",
       "url": "https://www.igc.int/en/gmr_summary.aspx"
     },
     {
       "topic": "metals",
       "status": "covered",
-      "note": "Indian traders and the World Gold Council see a possible gold rebound in 2027. No new copper or silver news.",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/gold-may-rebound-40-to-5000-in-2027-after-sharp-correction-says-experts/article71861389.ece"
+      "note": "Copper up over 8% on the US tariff; gold and silver ended a weak year on higher rates and a strong dollar.",
+      "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us"
     },
     {
       "topic": "money",
       "status": "covered",
-      "note": "Trump called the Fed the most dangerous enemy; market sees 85% chance of a January hike.",
-      "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia"
+      "note": "Dollar index up nearly 9% in 2026; Russia's central bank warns of tighter policy in 2027.",
+      "url": "https://www.interfax.ru/business/1139854"
     },
     {
       "topic": "politics",
       "status": "covered",
-      "note": "US strikes on Havana military sites; US chip export law to pass unsigned; Ukraine Christmas truce ended.",
-      "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+      "note": "US car tariff on Canada to 35%; Ukraine New Year truce with breach claims and a prisoner swap.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent"
     }
   ],
   "watch": [
-    "Indonesia's one-door palm oil export rules and the EU's Russian LNG ban both start Fri 1 Jan",
-    "A planned New Year's pause in the fighting in Ukraine",
-    "China's reply to the new US chip law, and whether it touches farm purchases",
-    "Next FAO Food Price Index (world food prices), early January"
+    "Next FAO Food Price Index (world food prices), early January",
+    "Whether the US resumes strikes on Iran, and attacks on ships near Hormuz",
+    "A third holiday truce in Ukraine around Orthodox Christmas (7 Jan), and possible peace talks in January",
+    "USDA's monthly world crop report (WASDE), mid-January"
   ]
 }

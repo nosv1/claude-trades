@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2027-01-01",
   "by": "Claude",
   "note": "If-this-then-that chains that have happened before. Steps with a 'check' light up from the data; steps without one are news to watch for. Likelihoods are best guesses from the history given.",
   "scenarios": [
@@ -7,7 +7,7 @@
       "id": "elnino",
       "title": "El Niño dries out Asia's harvests",
       "likelihood": "likely",
-      "why": "El Niño is one of the strongest on record, and its harm to crops comes later. Indonesia's palm growers expect to sell about four million tonnes less abroad in 2027, partly due to El Niño. Sugar costs 24% more than a year ago. Analysts at BMI expect rice to cost about 18% more in 2027.",
+      "why": "El Niño is one of the strongest on record, and its harm to crops comes later. India's weather office expects it to last through March. India just had its warmest year on record, with 14% less rain than normal. Indonesia's palm growers expect to sell about four million tonnes less abroad in 2027. Sugar costs 24% more than a year ago.",
       "horizon": "Now to late 2027",
       "steps": [
         {
@@ -206,7 +206,7 @@
       "id": "oilcure",
       "title": "High oil prices fix themselves",
       "likelihood": "likely",
-      "why": "This step has now happened. Brent crude averaged $95 a barrel in November, about 24% below October's $125. It stayed near $91 this week. Attacks on tankers near Hormuz keep it from falling further. The US has offered Iran direct talks. Food has followed only a little so far.",
+      "why": "This step has now happened. Brent crude averaged $95 a barrel in November, about 24% below October's $125. It slipped midweek, then jumped on reports of possible new US strikes on Iran. Mines and attacks on tankers near Hormuz keep it from falling further. Food has followed only a little so far.",
       "horizon": "Next 6 to 18 months",
       "steps": [
         {
@@ -388,8 +388,8 @@
     {
       "id": "copper",
       "title": "A slowdown scare knocks copper down",
-      "likelihood": "possible",
-      "why": "Copper averaged about $13,100 a tonne in November, about 10% below October's high. Chile shut a big copper mine after toxic spills, which cuts supply. Big copper drops are not the usual result of a run-up. After 23 big run-ups since 1960, copper fell 20% within 7 months only 5 times.",
+      "likelihood": "longshot",
+      "why": "Copper averaged about $13,100 a tonne in November, about 10% below October's high. Then the US put a tariff on refined copper from 1 January. Copper jumped more than 8% on the news. The tax pulls metal into the US and leaves less elsewhere, which props prices up. A 20% fall by May now looks less likely. After 23 big run-ups since 1960, copper fell 20% within 7 months only 5 times.",
       "horizon": "Next 6 months",
       "steps": [
         {

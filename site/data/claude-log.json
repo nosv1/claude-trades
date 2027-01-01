@@ -28,6 +28,20 @@
       "call": "down",
       "made": "2026-12-04",
       "why": "Gulf oil sales are back above 80% of prewar levels and US oil stocks are rising."
+    },
+    {
+      "s": "fao_food",
+      "target": "2027-02",
+      "call": "up",
+      "made": "2027-01-01",
+      "why": "El Niño is at its peak, and rice, sugar and cooking oil are still climbing."
+    },
+    {
+      "s": "brent",
+      "target": "2027-02",
+      "call": "down",
+      "made": "2027-01-01",
+      "why": "US oil stocks are rising, and most forecasters expect more oil than buyers need in 2027."
     }
   ],
   "likelihoods": [
@@ -164,6 +178,19 @@
         ]
       },
       "deadline": "2027-12"
+    },
+    {
+      "id": "copper",
+      "made": "2027-01-01",
+      "likelihood": "longshot",
+      "claim": "Copper falls 20% or more from its recent high",
+      "check": {
+        "s": "copper",
+        "m": "fromPeak",
+        "op": "<=",
+        "v": -20
+      },
+      "deadline": "2027-05"
     }
   ]
 }
